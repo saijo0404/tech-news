@@ -18,9 +18,7 @@
 
 ### 🔹 Hugging Face Blog
 <!-- START:huggingface -->
-- [Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon](docs/huggingface/blog/2026-11-26/Introducing%20the%20llama_cpp%20benchmark%20dashboard%20for%20AMD%20Ryzen%20and%20Radeon.md)
-- [Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference](docs/huggingface/blog/2026-11-26/Building%20on%20Nemotron%203_5%20Parse_%20Open%20Data_%20Fine-Tuning_%20and%20Faster%20Inference.md)
-- [Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems](docs/huggingface/blog/2026-11-26/Swarms_%20Flocks_%20Gangs_%20How%20to%20build_%20train_%20and%20evaluate%20multi-agent%20systems.md)
+- [Taking Trainium3 to the Track: Generating Videos with LTX-2.5](docs/huggingface/blog/2026-11-27/Taking%20Trainium3%20to%20the%20Track_%20Generating%20Videos%20with%20LTX-2_5.md)
 <!-- END:huggingface -->
 
 ### 🔹 vLLM Blog
