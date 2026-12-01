@@ -8,7 +8,14 @@
 
 ### 🔹 Google News
 <!-- START:google -->
-- [15 years of investing in Colombia’s talent and future](docs/google/blog/2026-11-26/15%20years%20of%20investing%20in%20Colombia_s%20talent%20and%20future.md)
+- [Designing Custom Evaluation Metrics in ADK for NL2SQL Data Agents](docs/google/cloud/2026-12-01/Designing%20Custom%20Evaluation%20Metrics%20in%20ADK%20for%20NL2SQL%20Data%20Agents.md)
+- [Bringing climate risk into focus with GenFocal](docs/google/research/2026-11-30/Bringing%20climate%20risk%20into%20focus%20with%20GenFocal.md)
+- [What this year’s Black Friday trends say about how people shop](docs/google/blog/2026-11-30/What%20this%20year_s%20Black%20Friday%20trends%20say%20about%20how%20people%20shop.md)
+- [How agents are reshaping software engineering](docs/google/blog/2026-11-30/How%20agents%20are%20reshaping%20software%20engineering.md)
+- [Govern AI agents on GKE: a deep dive into Gemini platform agent governance](docs/google/cloud/2026-11-30/Govern%20AI%20agents%20on%20GKE_%20a%20deep%20dive%20into%20Gemini%20platform%20agent%20governance.md)
+- [Cloud CISO Perspectives: Security Summit 2026: A CISO's guide to machine-speed defense](docs/google/cloud/2026-11-30/Cloud%20CISO%20Perspectives_%20Security%20Summit%202026_%20A%20CISO_s%20guide%20to%20machine-speed%20defense.md)
+- [We're rolling out a new model training control for Search Services History.](docs/google/blog/2026-11-30/We_re%20rolling%20out%20a%20new%20model%20training%20control%20for%20Search%20Services%20History.md)
+- [Ray-Kubernetes observability: Comprehensive logs, events, and TPU traces for Ray on GKE](docs/google/cloud/2026-11-30/Ray-Kubernetes%20observability_%20Comprehensive%20logs_%20events_%20and%20TPU%20traces%20for%20Ray%20on%20GKE.md)
 <!-- END:google -->
 
 ### 🔹 NVIDIA News
