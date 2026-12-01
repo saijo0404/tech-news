@@ -13,7 +13,9 @@
 
 ### 🔹 NVIDIA News
 <!-- START:nvidia -->
-- [Come for the Games, Stay for the Community With GeForce NOW](docs/nvidia/blogs/2026-11-26/Come%20for%20the%20Games_%20Stay%20for%20the%20Community%20With%20GeForce%20NOW.md)
+- [Post-Train NVIDIA Nemotron 3.5 Super VL for Specialized Computer-Use Agents](docs/nvidia/developer/2026-11-30/Post-Train%20NVIDIA%20Nemotron%203_5%20Super%20VL%20for%20Specialized%20Computer-Use%20Agents.md)
+- [NVIDIA and Partners Power Israel’s AI Infrastructure Buildout](docs/nvidia/newsroom/2026-11-30/NVIDIA%20and%20Partners%20Power%20Israel_s%20AI%20Infrastructure%20Buildout.md)
+- [NVIDIA Announces Expanded National Security and Export Controls Compliance Programs](docs/nvidia/newsroom/2026-11-30/NVIDIA%20Announces%20Expanded%20National%20Security%20and%20Export%20Controls%20Compliance%20Programs.md)
 <!-- END:nvidia -->
 
 ### 🔹 Hugging Face Blog
