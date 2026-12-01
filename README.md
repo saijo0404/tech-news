@@ -27,7 +27,11 @@
 
 ### 🔹 Hugging Face Blog
 <!-- START:huggingface -->
-- [Taking Trainium3 to the Track: Generating Videos with LTX-2.5](docs/huggingface/blog/2026-11-27/Taking%20Trainium3%20to%20the%20Track_%20Generating%20Videos%20with%20LTX-2_5.md)
+- [State of Open Source on Hugging Face: Fall 2026](docs/huggingface/blog/2026-11-30/State%20of%20Open%20Source%20on%20Hugging%20Face_%20Fall%202026.md)
+- [Introducing Olmicro: Small, efficient hybrid models built in the open](docs/huggingface/blog/2026-11-30/Introducing%20Olmicro_%20Small_%20efficient%20hybrid%20models%20built%20in%20the%20open.md)
+- [Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion](docs/huggingface/blog/2026-11-30/Granite%20Docling%20V2_%20Compact%20Vision-Language%20Models%20for%20End-to-End%20Document%20Conversion.md)
+- [AutoFA: Towards Targeted AI Improvement](docs/huggingface/blog/2026-11-30/AutoFA_%20Towards%20Targeted%20AI%20Improvement.md)
+- [Edge AI in wonderland](docs/huggingface/blog/2026-11-30/Edge%20AI%20in%20wonderland.md)
 <!-- END:huggingface -->
 
 ### 🔹 vLLM Blog
