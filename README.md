@@ -8,14 +8,21 @@
 
 ### 🔹 Google News
 <!-- START:google -->
-- [Designing Custom Evaluation Metrics in ADK for NL2SQL Data Agents](docs/google/cloud/2026-12-01/Designing%20Custom%20Evaluation%20Metrics%20in%20ADK%20for%20NL2SQL%20Data%20Agents.md)
-- [Bringing climate risk into focus with GenFocal](docs/google/research/2026-11-30/Bringing%20climate%20risk%20into%20focus%20with%20GenFocal.md)
-- [What this year’s Black Friday trends say about how people shop](docs/google/blog/2026-11-30/What%20this%20year_s%20Black%20Friday%20trends%20say%20about%20how%20people%20shop.md)
-- [How agents are reshaping software engineering](docs/google/blog/2026-11-30/How%20agents%20are%20reshaping%20software%20engineering.md)
-- [Govern AI agents on GKE: a deep dive into Gemini platform agent governance](docs/google/cloud/2026-11-30/Govern%20AI%20agents%20on%20GKE_%20a%20deep%20dive%20into%20Gemini%20platform%20agent%20governance.md)
-- [Cloud CISO Perspectives: Security Summit 2026: A CISO's guide to machine-speed defense](docs/google/cloud/2026-11-30/Cloud%20CISO%20Perspectives_%20Security%20Summit%202026_%20A%20CISO_s%20guide%20to%20machine-speed%20defense.md)
-- [We're rolling out a new model training control for Search Services History.](docs/google/blog/2026-11-30/We_re%20rolling%20out%20a%20new%20model%20training%20control%20for%20Search%20Services%20History.md)
-- [Ray-Kubernetes observability: Comprehensive logs, events, and TPU traces for Ray on GKE](docs/google/cloud/2026-11-30/Ray-Kubernetes%20observability_%20Comprehensive%20logs_%20events_%20and%20TPU%20traces%20for%20Ray%20on%20GKE.md)
+- [4 new updates in the Android 17 December release](docs/google/blog/2026-12-01/4%20new%20updates%20in%20the%20Android%2017%20December%20release.md)
+- [December Android Drop: Share moments with tap to share, video maker, and more](docs/google/blog/2026-12-01/December%20Android%20Drop_%20Share%20moments%20with%20tap%20to%20share_%20video%20maker_%20and%20more.md)
+- [Create polished videos out of your everyday clips in Google Photos.](docs/google/blog/2026-12-01/Create%20polished%20videos%20out%20of%20your%20everyday%20clips%20in%20Google%20Photos.md)
+- [Google Cloud Next 2027 registration is officially open](docs/google/cloud/2026-12-01/Google%20Cloud%20Next%202027%20registration%20is%20officially%20open.md)
+- [Ask Family Link makes managing parental controls easier](docs/google/blog/2026-12-01/Ask%20Family%20Link%20makes%20managing%20parental%20controls%20easier.md)
+- [Look back at your year with YouTube Recap](docs/google/blog/2026-12-01/Look%20back%20at%20your%20year%20with%20YouTube%20Recap.md)
+- [YouTube’s 2026 end-of-year lists are here](docs/google/blog/2026-12-01/YouTube_s%202026%20end-of-year%20lists%20are%20here.md)
+- [CellGemma: Predicting cell responses to help accelerate cancer research](docs/google/blog/2026-12-01/CellGemma_%20Predicting%20cell%20responses%20to%20help%20accelerate%20cancer%20research.md)
+- [4 artists debut works from our first Dataland residency](docs/google/blog/2026-12-01/4%20artists%20debut%20works%20from%20our%20first%20Dataland%20residency.md)
+- [Process your PDFs for scalable search and analytics with BigQuery document AI](docs/google/cloud/2026-12-01/Process%20your%20PDFs%20for%20scalable%20search%20and%20analytics%20with%20BigQuery%20document%20AI.md)
+- [From borderless data to borderless context: context engineering for cross-cloud agents](docs/google/cloud/2026-12-01/From%20borderless%20data%20to%20borderless%20context_%20context%20engineering%20for%20cross-cloud%20agents.md)
+- [Turn unstructured data into structured SQL insights with BigQuery AI.AGG (now GA)](docs/google/cloud/2026-12-01/Turn%20unstructured%20data%20into%20structured%20SQL%20insights%20with%20BigQuery%20AI_AGG%20_now%20GA.md)
+- [Customers cite 319% ROI with Gemini in Google Security Operations](docs/google/cloud/2026-12-01/Customers%20cite%20319_%20ROI%20with%20Gemini%20in%20Google%20Security%20Operations.md)
+- [Bridge app-to-network diagnostics with Network Services Monitoring](docs/google/cloud/2026-12-01/Bridge%20app-to-network%20diagnostics%20with%20Network%20Services%20Monitoring.md)
+- [Build your audience and measure performance with new Search updates](docs/google/blog/2026-12-01/Build%20your%20audience%20and%20measure%20performance%20with%20new%20Search%20updates.md)
 <!-- END:google -->
 
 ### 🔹 NVIDIA News
