@@ -53,11 +53,8 @@
 
 ### 🔹 Hugging Face Blog
 <!-- START:huggingface -->
-- [State of Open Source on Hugging Face: Fall 2026](docs/huggingface/blog/2026-11-30/State%20of%20Open%20Source%20on%20Hugging%20Face_%20Fall%202026.md)
-- [Introducing Olmicro: Small, efficient hybrid models built in the open](docs/huggingface/blog/2026-11-30/Introducing%20Olmicro_%20Small_%20efficient%20hybrid%20models%20built%20in%20the%20open.md)
-- [Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion](docs/huggingface/blog/2026-11-30/Granite%20Docling%20V2_%20Compact%20Vision-Language%20Models%20for%20End-to-End%20Document%20Conversion.md)
-- [AutoFA: Towards Targeted AI Improvement](docs/huggingface/blog/2026-11-30/AutoFA_%20Towards%20Targeted%20AI%20Improvement.md)
-- [Edge AI in wonderland](docs/huggingface/blog/2026-11-30/Edge%20AI%20in%20wonderland.md)
+- [Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments](docs/huggingface/blog/2026-12-01/Introducing%20DR%20Tulu%202_%20An%20open%20deep%20research%20agent%20trained%20in%20diverse%20simulated%20environments.md)
+- [Harness Engineering Through Configuration: What VAKRA Taught CUGA](docs/huggingface/blog/2026-12-01/Harness%20Engineering%20Through%20Configuration_%20What%20VAKRA%20Taught%20CUGA.md)
 <!-- END:huggingface -->
 
 ### 🔹 vLLM Blog
