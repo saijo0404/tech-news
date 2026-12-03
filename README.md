@@ -27,28 +27,12 @@
 
 ### 🔹 NVIDIA News
 <!-- START:nvidia -->
-- [NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’](docs/nvidia/blogs/2026-12-01/NVIDIA_s%20Kari%20Briski_%20Open%20Models%20Are%20Driving%20a%20_Fundamental%20Shift%20in%20Developing%20and%20Building%20Software.md)
-- [NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents](docs/nvidia/blogs/2026-12-01/NVIDIA_s%20Justin%20Boitano_%20Building%20the%20Technology%20Foundation%20for%20Safe_%20Secure%20Agents.md)
-- [NVIDIA’s Ian Buck: America’s SI Infrastructure Is Being Built at Home, and Headed to Orbit](docs/nvidia/blogs/2026-12-01/NVIDIA_s%20Ian%20Buck_%20America_s%20SI%20Infrastructure%20Is%20Being%20Built%20at%20Home_%20and%20Headed%20to%20Orbit.md)
-- [Reduce Decision-Model Latency for Agent Security with NVIDIA Groq 3 LPX](docs/nvidia/developer/2026-12-01/Reduce%20Decision-Model%20Latency%20for%20Agent%20Security%20with%20NVIDIA%20Groq%203%20LPX.md)
-- [NVIDIA Space Computing Platform Expands Computing in Orbit and Accelerates Geospatial Agents](docs/nvidia/developer/2026-12-01/NVIDIA%20Space%20Computing%20Platform%20Expands%20Computing%20in%20Orbit%20and%20Accelerates%20Geospatial%20Agents.md)
-- [NVIDIA Aerial Sense: Unlocking High-Fidelity Sensing in Cellular Networks](docs/nvidia/developer/2026-12-01/NVIDIA%20Aerial%20Sense_%20Unlocking%20High-Fidelity%20Sensing%20in%20Cellular%20Networks.md)
-- [Scaling Data Processing for Agentic Workloads with NVIDIA Reference Architecture](docs/nvidia/developer/2026-12-01/Scaling%20Data%20Processing%20for%20Agentic%20Workloads%20with%20NVIDIA%20Reference%20Architecture.md)
-- [NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI](docs/nvidia/blogs/2026-12-01/NVIDIA%20and%20AWS%20Bring%20Vera%20Rubin%20to%20General%20Availability%20on%20Amazon%20EC2_%20Advancing%20Agentic%20and%20Physical%20AI.md)
-- [NVIDIA Advances Wireless Networks as Platforms for Physical AI](docs/nvidia/blogs/2026-12-01/NVIDIA%20Advances%20Wireless%20Networks%20as%20Platforms%20for%20Physical%20AI.md)
-- [NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit](docs/nvidia/blogs/2026-12-01/NVIDIA%20GeoNeMo%20Helps%20Developers%20Build%20Agents%20to%20Speed%20Geospatial%20Intelligence%20from%20Earth%20to%20Orbit.md)
-- [NVIDIA Expands Its Genesis Mission Work With New Fusion Technology to Advance Discovery of New Energy Sources](docs/nvidia/blogs/2026-12-01/NVIDIA%20Expands%20Its%20Genesis%20Mission%20Work%20With%20New%20Fusion%20Technology%20to%20Advance%20Discovery%20of%20New%20Energy%20Sources.md)
-- [Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders Speed Research](docs/nvidia/blogs/2026-12-01/Patients%20Move%20Closer%20to%20Better%20Treatments%20as%20NVIDIA%20and%20Healthcare%20Leaders%20Speed%20Research.md)
-- [From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With NVIDIA Technologies](docs/nvidia/blogs/2026-12-01/From%20Factory%20Floors%20to%20Farm%20Fields_%20Robots%20Take%20On%20the%20Heavy%20Lifting%20With%20NVIDIA%20Technologies.md)
-- [America’s Industrial Expansion Accelerates With NVIDIA and Partners, Supporting Chip Production, Jobs and Local Suppliers](docs/nvidia/blogs/2026-12-01/America_s%20Industrial%20Expansion%20Accelerates%20With%20NVIDIA%20and%20Partners_%20Supporting%20Chip%20Production_%20Jobs%20and%20Local%20Suppliers.md)
-- [NVIDIA Announces Model Risk Bench to Help Identify and Mitigate Safety Risks](docs/nvidia/blogs/2026-12-01/NVIDIA%20Announces%20Model%20Risk%20Bench%20to%20Help%20Identify%20and%20Mitigate%20Safety%20Risks.md)
-- [NVIDIA Local AI Systems Give America Private, Secure Access to Open Source Models, Agents and Operating Systems Running on Device](docs/nvidia/blogs/2026-12-01/NVIDIA%20Local%20AI%20Systems%20Give%20America%20Private_%20Secure%20Access%20to%20Open%20Source%20Models_%20Agents%20and%20Operating%20Systems%20Running%20on%20Device.md)
-- [Cerebras and NVIDIA Collaborate to Accelerate Agentic Inference](docs/nvidia/newsroom/2026-12-01/Cerebras%20and%20NVIDIA%20Collaborate%20to%20Accelerate%20Agentic%20Inference.md)
-- [NVIDIA Accelerates US Leadership With Infrastructure Across Energy, Robotics, Healthcare and Quantum Research](docs/nvidia/newsroom/2026-12-01/NVIDIA%20Accelerates%20US%20Leadership%20With%20Infrastructure%20Across%20Energy_%20Robotics_%20Healthcare%20and%20Quantum%20Research.md)
-- [NVIDIA Open Models Advance Frontier for Enterprises and Industries](docs/nvidia/newsroom/2026-12-01/NVIDIA%20Open%20Models%20Advance%20Frontier%20for%20Enterprises%20and%20Industries.md)
-- [NVIDIA Launches Vera Rubin NVL72 Space Computing Platform in Partnership With SpaceX](docs/nvidia/newsroom/2026-12-01/NVIDIA%20Launches%20Vera%20Rubin%20NVL72%20Space%20Computing%20Platform%20in%20Partnership%20With%20SpaceX.md)
-- [NVIDIA and Partners Expand US Manufacturing, Create Jobs and Invest in American Workers](docs/nvidia/newsroom/2026-12-01/NVIDIA%20and%20Partners%20Expand%20US%20Manufacturing_%20Create%20Jobs%20and%20Invest%20in%20American%20Workers.md)
-- [NVIDIA and US Technology Leaders Make Agents Faster and Safer](docs/nvidia/newsroom/2026-12-01/NVIDIA%20and%20US%20Technology%20Leaders%20Make%20Agents%20Faster%20and%20Safer.md)
+- [‘What Matters Is Doing It’: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year](docs/nvidia/blogs/2026-12-02/What%20Matters%20Is%20Doing%20It_%20US%20Department%20of%20Energy_s%20Dar%C3%ADo%20Gil%20and%20NVIDIA_s%20Ian%20Buck%20on%20Genesis%20Mission_s%20First%20Year.md)
+- [Jensen Huang Joins Agent Safety Panel at GTC Washington, DC](docs/nvidia/newsroom/2026-12-02/Jensen%20Huang%20Joins%20Agent%20Safety%20Panel%20at%20GTC%20Washington_%20DC.md)
+- [Boost Protein Expression and Predict Variant Effects with CodonFM 5B](docs/nvidia/developer/2026-12-02/Boost%20Protein%20Expression%20and%20Predict%20Variant%20Effects%20with%20CodonFM%205B.md)
+- [Run Low-Latency Quantum Workloads on NVIDIA Groq 3 LPX](docs/nvidia/developer/2026-12-02/Run%20Low-Latency%20Quantum%20Workloads%20on%20NVIDIA%20Groq%203%20LPX.md)
+- [NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines](docs/nvidia/blogs/2026-12-02/NVIDIA_s%20Rev%20Lebaredian_%20America_s%20Factory%20Comeback%20Pairs%20Humans%20With%20Machines.md)
+- [NVIDIA Strengthens US Quantum Leadership With Groq 3 LPX Breakthrough in Quantum Error Correction](docs/nvidia/blogs/2026-12-01/NVIDIA%20Strengthens%20US%20Quantum%20Leadership%20With%20Groq%203%20LPX%20Breakthrough%20in%20Quantum%20Error%20Correction.md)
 <!-- END:nvidia -->
 
 ### 🔹 Hugging Face Blog
