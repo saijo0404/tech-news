@@ -34,8 +34,9 @@
 
 ### 🔹 Hugging Face Blog
 <!-- START:huggingface -->
-- [Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments](docs/huggingface/blog/2026-12-01/Introducing%20DR%20Tulu%202_%20An%20open%20deep%20research%20agent%20trained%20in%20diverse%20simulated%20environments.md)
-- [Harness Engineering Through Configuration: What VAKRA Taught CUGA](docs/huggingface/blog/2026-12-01/Harness%20Engineering%20Through%20Configuration_%20What%20VAKRA%20Taught%20CUGA.md)
+- [Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning](docs/huggingface/blog/2026-12-02/Introducing%20MolmoWeb%202_%20Advancing%20open%20visual%20web%20agents%20with%20reinforcement%20learning.md)
+- [EVA-Bench Goes Multilingual: What English Scores Don't Tell You](docs/huggingface/blog/2026-12-02/EVA-Bench%20Goes%20Multilingual_%20What%20English%20Scores%20Don_t%20Tell%20You.md)
+- [Voice Code Bench joins the Open ASR Leaderboard](docs/huggingface/blog/2026-12-02/Voice%20Code%20Bench%20joins%20the%20Open%20ASR%20Leaderboard.md)
 <!-- END:huggingface -->
 
 ### 🔹 vLLM Blog
