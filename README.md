@@ -8,21 +8,18 @@
 
 ### 🔹 Google News
 <!-- START:google -->
-- [4 new updates in the Android 17 December release](docs/google/blog/2026-12-01/4%20new%20updates%20in%20the%20Android%2017%20December%20release.md)
-- [December Android Drop: Share moments with tap to share, video maker, and more](docs/google/blog/2026-12-01/December%20Android%20Drop_%20Share%20moments%20with%20tap%20to%20share_%20video%20maker_%20and%20more.md)
-- [Create polished videos out of your everyday clips in Google Photos.](docs/google/blog/2026-12-01/Create%20polished%20videos%20out%20of%20your%20everyday%20clips%20in%20Google%20Photos.md)
-- [Google Cloud Next 2027 registration is officially open](docs/google/cloud/2026-12-01/Google%20Cloud%20Next%202027%20registration%20is%20officially%20open.md)
-- [Ask Family Link makes managing parental controls easier](docs/google/blog/2026-12-01/Ask%20Family%20Link%20makes%20managing%20parental%20controls%20easier.md)
-- [Look back at your year with YouTube Recap](docs/google/blog/2026-12-01/Look%20back%20at%20your%20year%20with%20YouTube%20Recap.md)
-- [YouTube’s 2026 end-of-year lists are here](docs/google/blog/2026-12-01/YouTube_s%202026%20end-of-year%20lists%20are%20here.md)
-- [CellGemma: Predicting cell responses to help accelerate cancer research](docs/google/blog/2026-12-01/CellGemma_%20Predicting%20cell%20responses%20to%20help%20accelerate%20cancer%20research.md)
-- [4 artists debut works from our first Dataland residency](docs/google/blog/2026-12-01/4%20artists%20debut%20works%20from%20our%20first%20Dataland%20residency.md)
-- [Process your PDFs for scalable search and analytics with BigQuery document AI](docs/google/cloud/2026-12-01/Process%20your%20PDFs%20for%20scalable%20search%20and%20analytics%20with%20BigQuery%20document%20AI.md)
-- [From borderless data to borderless context: context engineering for cross-cloud agents](docs/google/cloud/2026-12-01/From%20borderless%20data%20to%20borderless%20context_%20context%20engineering%20for%20cross-cloud%20agents.md)
-- [Turn unstructured data into structured SQL insights with BigQuery AI.AGG (now GA)](docs/google/cloud/2026-12-01/Turn%20unstructured%20data%20into%20structured%20SQL%20insights%20with%20BigQuery%20AI_AGG%20_now%20GA.md)
-- [Customers cite 319% ROI with Gemini in Google Security Operations](docs/google/cloud/2026-12-01/Customers%20cite%20319_%20ROI%20with%20Gemini%20in%20Google%20Security%20Operations.md)
-- [Bridge app-to-network diagnostics with Network Services Monitoring](docs/google/cloud/2026-12-01/Bridge%20app-to-network%20diagnostics%20with%20Network%20Services%20Monitoring.md)
-- [Build your audience and measure performance with new Search updates](docs/google/blog/2026-12-01/Build%20your%20audience%20and%20measure%20performance%20with%20new%20Search%20updates.md)
+- [Introducing Gemini 4 Live and Gemini 4 Live Translate](docs/google/blog/2026-12-02/Introducing%20Gemini%204%20Live%20and%20Gemini%204%20Live%20Translate.md)
+- [See what 14 builders are making with Gemini 4 models](docs/google/blog/2026-12-02/See%20what%2014%20builders%20are%20making%20with%20Gemini%204%20models.md)
+- [Built for enterprise reliability: Inside Google's self-healing global network for the AI era](docs/google/cloud/2026-12-02/Built%20for%20enterprise%20reliability_%20Inside%20Google_s%20self-healing%20global%20network%20for%20the%20AI%20era.md)
+- [How Google Cloud uses AI to diagnose and repair data center hardware faster](docs/google/cloud/2026-12-02/How%20Google%20Cloud%20uses%20AI%20to%20diagnose%20and%20repair%20data%20center%20hardware%20faster.md)
+- [Announcing Conversational Analytics for Bigtable and Firestore](docs/google/cloud/2026-12-02/Announcing%20Conversational%20Analytics%20for%20Bigtable%20and%20Firestore.md)
+- [How Confidential Agents can help you achieve continuous compliance](docs/google/cloud/2026-12-02/How%20Confidential%20Agents%20can%20help%20you%20achieve%20continuous%20compliance.md)
+- [How Google Cloud partners build live Gemini demos in under 15 minutes](docs/google/cloud/2026-12-02/How%20Google%20Cloud%20partners%20build%20live%20Gemini%20demos%20in%20under%2015%20minutes.md)
+- [We’re announcing new energy, infrastructure, and community investments in Columbia County, Georgia.](docs/google/blog/2026-12-02/We_re%20announcing%20new%20energy_%20infrastructure_%20and%20community%20investments%20in%20Columbia%20County_%20Georgia.md)
+- [6 tips to stay safe online and spot modern advertising scams](docs/google/blog/2026-12-02/6%20tips%20to%20stay%20safe%20online%20and%20spot%20modern%20advertising%20scams.md)
+- [Google achieves approval for NATO restricted workloads across cloud and AI services](docs/google/cloud/2026-12-02/Google%20achieves%20approval%20for%20NATO%20restricted%20workloads%20across%20cloud%20and%20AI%20services.md)
+- [CellGemma: Predicting cell responses to help accelerate cancer research](docs/google/deepmind/2026-12-01/CellGemma_%20Predicting%20cell%20responses%20to%20help%20accelerate%20cancer%20research.md)
+- [Accurate scientific data curation and citation verification with Google Antigravity](docs/google/deepmind/2026-12-01/Accurate%20scientific%20data%20curation%20and%20citation%20verification%20with%20Google%20Antigravity.md)
 <!-- END:google -->
 
 ### 🔹 NVIDIA News
