@@ -42,8 +42,7 @@
 
 ### 🔹 vLLM Blog
 <!-- START:vllm -->
-- [Day 0 support for Amazon Ergo on vLLM](docs/vllm/blog/2026-12-01/Day%200%20support%20for%20Amazon%20Ergo%20on%20vLLM.md)
-- [Inferact and Red Hat AI bring speculative decoding to Kimi K3.1 Pro and Muse Spark Open](docs/vllm/blog/2026-12-01/Inferact%20and%20Red%20Hat%20AI%20bring%20speculative%20decoding%20to%20Kimi%20K3_1%20Pro%20and%20Muse%20Spark%20Open.md)
+- [vLLM Semantic Router v0.5 Ariadne: Routing the World's Intelligence](docs/vllm/blog/2026-12-02/vLLM%20Semantic%20Router%20v0_5%20Ariadne_%20Routing%20the%20World_s%20Intelligence.md)
 <!-- END:vllm -->
 
 ---
