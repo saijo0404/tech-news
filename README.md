@@ -8,18 +8,19 @@
 
 ### 🔹 Google News
 <!-- START:google -->
-- [Introducing Gemini 4 Live and Gemini 4 Live Translate](docs/google/blog/2026-12-02/Introducing%20Gemini%204%20Live%20and%20Gemini%204%20Live%20Translate.md)
-- [See what 14 builders are making with Gemini 4 models](docs/google/blog/2026-12-02/See%20what%2014%20builders%20are%20making%20with%20Gemini%204%20models.md)
-- [Built for enterprise reliability: Inside Google's self-healing global network for the AI era](docs/google/cloud/2026-12-02/Built%20for%20enterprise%20reliability_%20Inside%20Google_s%20self-healing%20global%20network%20for%20the%20AI%20era.md)
-- [How Google Cloud uses AI to diagnose and repair data center hardware faster](docs/google/cloud/2026-12-02/How%20Google%20Cloud%20uses%20AI%20to%20diagnose%20and%20repair%20data%20center%20hardware%20faster.md)
-- [Announcing Conversational Analytics for Bigtable and Firestore](docs/google/cloud/2026-12-02/Announcing%20Conversational%20Analytics%20for%20Bigtable%20and%20Firestore.md)
-- [How Confidential Agents can help you achieve continuous compliance](docs/google/cloud/2026-12-02/How%20Confidential%20Agents%20can%20help%20you%20achieve%20continuous%20compliance.md)
-- [How Google Cloud partners build live Gemini demos in under 15 minutes](docs/google/cloud/2026-12-02/How%20Google%20Cloud%20partners%20build%20live%20Gemini%20demos%20in%20under%2015%20minutes.md)
-- [We’re announcing new energy, infrastructure, and community investments in Columbia County, Georgia.](docs/google/blog/2026-12-02/We_re%20announcing%20new%20energy_%20infrastructure_%20and%20community%20investments%20in%20Columbia%20County_%20Georgia.md)
-- [6 tips to stay safe online and spot modern advertising scams](docs/google/blog/2026-12-02/6%20tips%20to%20stay%20safe%20online%20and%20spot%20modern%20advertising%20scams.md)
-- [Google achieves approval for NATO restricted workloads across cloud and AI services](docs/google/cloud/2026-12-02/Google%20achieves%20approval%20for%20NATO%20restricted%20workloads%20across%20cloud%20and%20AI%20services.md)
-- [CellGemma: Predicting cell responses to help accelerate cancer research](docs/google/deepmind/2026-12-01/CellGemma_%20Predicting%20cell%20responses%20to%20help%20accelerate%20cancer%20research.md)
-- [Accurate scientific data curation and citation verification with Google Antigravity](docs/google/deepmind/2026-12-01/Accurate%20scientific%20data%20curation%20and%20citation%20verification%20with%20Google%20Antigravity.md)
+- [Googlebook’s December update makes organizing, multitasking, and gaming easier.](docs/google/blog/2026-12-03/Googlebook_s%20December%20update%20makes%20organizing_%20multitasking_%20and%20gaming%20easier.md)
+- [Try Pillowfort, an experimental game creation tool built with game creators](docs/google/blog/2026-12-03/Try%20Pillowfort_%20an%20experimental%20game%20creation%20tool%20built%20with%20game%20creators.md)
+- [Introducing mid-conversation instructions in the Gemini API](docs/google/blog/2026-12-03/Introducing%20mid-conversation%20instructions%20in%20the%20Gemini%20API.md)
+- [Introducing MedGemma 2: Our most capable open model for health AI developers](docs/google/research/2026-12-03/Introducing%20MedGemma%202_%20Our%20most%20capable%20open%20model%20for%20health%20AI%20developers.md)
+- [The latest AI news we announced in November 2026](docs/google/blog/2026-12-03/The%20latest%20AI%20news%20we%20announced%20in%20November%202026.md)
+- [Introducing MedGemma 2: our most advanced open model for healthcare](docs/google/blog/2026-12-03/Introducing%20MedGemma%202_%20our%20most%20advanced%20open%20model%20for%20healthcare.md)
+- [How state health agencies can tackle complex workflows with Gemini](docs/google/cloud/2026-12-03/How%20state%20health%20agencies%20can%20tackle%20complex%20workflows%20with%20Gemini.md)
+- [Prescribing innovation: Lessons from Myralis’ AI journey with Cortex Framework](docs/google/cloud/2026-12-03/Prescribing%20innovation_%20Lessons%20from%20Myralis_%20AI%20journey%20with%20Cortex%20Framework.md)
+- [Announcing GKE self-service scaling to 5,000 nodes, in five minutes or less](docs/google/cloud/2026-12-03/Announcing%20GKE%20self-service%20scaling%20to%205_000%20nodes_%20in%20five%20minutes%20or%20less.md)
+- [Flattening PostgreSQL vector index memory with AlloyDB ScaNN](docs/google/cloud/2026-12-03/Flattening%20PostgreSQL%20vector%20index%20memory%20with%20AlloyDB%20ScaNN.md)
+- [3 Gemini holiday trends — and prompts to try](docs/google/blog/2026-12-03/3%20Gemini%20holiday%20trends%20_%20and%20prompts%20to%20try.md)
+- [Supporting the U.S. government's guidance on post-quantum cryptography](docs/google/blog/2026-12-03/Supporting%20the%20U_S_%20government_s%20guidance%20on%20post-quantum%20cryptography.md)
+- [Stay ahead of culture with YouTube Insights.](docs/google/blog/2026-12-03/Stay%20ahead%20of%20culture%20with%20YouTube%20Insights.md)
 <!-- END:google -->
 
 ### 🔹 NVIDIA News
