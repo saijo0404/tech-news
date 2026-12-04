@@ -24,12 +24,12 @@
 
 ### 🔹 NVIDIA News
 <!-- START:nvidia -->
-- [‘What Matters Is Doing It’: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year](docs/nvidia/blogs/2026-12-02/What%20Matters%20Is%20Doing%20It_%20US%20Department%20of%20Energy_s%20Dar%C3%ADo%20Gil%20and%20NVIDIA_s%20Ian%20Buck%20on%20Genesis%20Mission_s%20First%20Year.md)
-- [Jensen Huang Joins Agent Safety Panel at GTC Washington, DC](docs/nvidia/newsroom/2026-12-02/Jensen%20Huang%20Joins%20Agent%20Safety%20Panel%20at%20GTC%20Washington_%20DC.md)
-- [Boost Protein Expression and Predict Variant Effects with CodonFM 5B](docs/nvidia/developer/2026-12-02/Boost%20Protein%20Expression%20and%20Predict%20Variant%20Effects%20with%20CodonFM%205B.md)
-- [Run Low-Latency Quantum Workloads on NVIDIA Groq 3 LPX](docs/nvidia/developer/2026-12-02/Run%20Low-Latency%20Quantum%20Workloads%20on%20NVIDIA%20Groq%203%20LPX.md)
-- [NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines](docs/nvidia/blogs/2026-12-02/NVIDIA_s%20Rev%20Lebaredian_%20America_s%20Factory%20Comeback%20Pairs%20Humans%20With%20Machines.md)
-- [NVIDIA Strengthens US Quantum Leadership With Groq 3 LPX Breakthrough in Quantum Error Correction](docs/nvidia/blogs/2026-12-01/NVIDIA%20Strengthens%20US%20Quantum%20Leadership%20With%20Groq%203%20LPX%20Breakthrough%20in%20Quantum%20Error%20Correction.md)
+- [NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’](docs/nvidia/blogs/2026-12-03/NVIDIA_s%20Gilad%20Shainer_%20The%20Network%20Connects%20Racks%20of%20Servers%20Into%20_One%20Computer.md)
+- [Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid](docs/nvidia/blogs/2026-12-03/Light%20Switch%20to%20Dimmer_%20NVIDIA_s%20Vladimir%20Troy%20and%20Warren%20Barkley%20on%20Data%20Centers%20That%20Work%20With%20the%20Grid.md)
+- [Combine Tile Code and SIMT Library Calls in One Kernel with NVIDIA CUDA Tile](docs/nvidia/developer/2026-12-03/Combine%20Tile%20Code%20and%20SIMT%20Library%20Calls%20in%20One%20Kernel%20with%20NVIDIA%20CUDA%20Tile.md)
+- [How to Validate an AI Factory Software Stack Ahead of Hardware Delivery](docs/nvidia/developer/2026-12-03/How%20to%20Validate%20an%20AI%20Factory%20Software%20Stack%20Ahead%20of%20Hardware%20Delivery.md)
+- [NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench](docs/nvidia/blogs/2026-12-03/NVIDIA_s%20Rory%20Kelleher_%20In%20Healthcare_%20AI%20Agents%20Head%20to%20the%20Bedside%20and%20the%20Bench.md)
+- [Enable Reasoning-Based Robotic Navigation with NVIDIA Alpamayo](docs/nvidia/developer/2026-12-03/Enable%20Reasoning-Based%20Robotic%20Navigation%20with%20NVIDIA%20Alpamayo.md)
 <!-- END:nvidia -->
 
 ### 🔹 Hugging Face Blog
