@@ -35,9 +35,9 @@
 
 ### 🔹 Hugging Face Blog
 <!-- START:huggingface -->
-- [Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning](docs/huggingface/blog/2026-12-02/Introducing%20MolmoWeb%202_%20Advancing%20open%20visual%20web%20agents%20with%20reinforcement%20learning.md)
-- [EVA-Bench Goes Multilingual: What English Scores Don't Tell You](docs/huggingface/blog/2026-12-02/EVA-Bench%20Goes%20Multilingual_%20What%20English%20Scores%20Don_t%20Tell%20You.md)
-- [Voice Code Bench joins the Open ASR Leaderboard](docs/huggingface/blog/2026-12-02/Voice%20Code%20Bench%20joins%20the%20Open%20ASR%20Leaderboard.md)
+- [Molmo 3: Bringing 3D understanding and grounding to an open vision-language model](docs/huggingface/blog/2026-12-03/Molmo%203_%20Bringing%203D%20understanding%20and%20grounding%20to%20an%20open%20vision-language%20model.md)
+- [VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs](docs/huggingface/blog/2026-12-03/VisionPsy2_%20Pushing%20the%20Sub-1B%20Frontier%20for%20On-Device%20VLMs.md)
+- [Evaluating agents entirely on the Hub](docs/huggingface/blog/2026-11-28/Evaluating%20agents%20entirely%20on%20the%20Hub.md)
 <!-- END:huggingface -->
 
 ### 🔹 vLLM Blog
