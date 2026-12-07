@@ -8,19 +8,12 @@
 
 ### 🔹 Google News
 <!-- START:google -->
-- [Googlebook’s December update makes organizing, multitasking, and gaming easier.](docs/google/blog/2026-12-03/Googlebook_s%20December%20update%20makes%20organizing_%20multitasking_%20and%20gaming%20easier.md)
-- [Try Pillowfort, an experimental game creation tool built with game creators](docs/google/blog/2026-12-03/Try%20Pillowfort_%20an%20experimental%20game%20creation%20tool%20built%20with%20game%20creators.md)
-- [Introducing mid-conversation instructions in the Gemini API](docs/google/blog/2026-12-03/Introducing%20mid-conversation%20instructions%20in%20the%20Gemini%20API.md)
-- [Introducing MedGemma 2: Our most capable open model for health AI developers](docs/google/research/2026-12-03/Introducing%20MedGemma%202_%20Our%20most%20capable%20open%20model%20for%20health%20AI%20developers.md)
-- [The latest AI news we announced in November 2026](docs/google/blog/2026-12-03/The%20latest%20AI%20news%20we%20announced%20in%20November%202026.md)
-- [Introducing MedGemma 2: our most advanced open model for healthcare](docs/google/blog/2026-12-03/Introducing%20MedGemma%202_%20our%20most%20advanced%20open%20model%20for%20healthcare.md)
-- [How state health agencies can tackle complex workflows with Gemini](docs/google/cloud/2026-12-03/How%20state%20health%20agencies%20can%20tackle%20complex%20workflows%20with%20Gemini.md)
-- [Prescribing innovation: Lessons from Myralis’ AI journey with Cortex Framework](docs/google/cloud/2026-12-03/Prescribing%20innovation_%20Lessons%20from%20Myralis_%20AI%20journey%20with%20Cortex%20Framework.md)
-- [Announcing GKE self-service scaling to 5,000 nodes, in five minutes or less](docs/google/cloud/2026-12-03/Announcing%20GKE%20self-service%20scaling%20to%205_000%20nodes_%20in%20five%20minutes%20or%20less.md)
-- [Flattening PostgreSQL vector index memory with AlloyDB ScaNN](docs/google/cloud/2026-12-03/Flattening%20PostgreSQL%20vector%20index%20memory%20with%20AlloyDB%20ScaNN.md)
-- [3 Gemini holiday trends — and prompts to try](docs/google/blog/2026-12-03/3%20Gemini%20holiday%20trends%20_%20and%20prompts%20to%20try.md)
-- [Supporting the U.S. government's guidance on post-quantum cryptography](docs/google/blog/2026-12-03/Supporting%20the%20U_S_%20government_s%20guidance%20on%20post-quantum%20cryptography.md)
-- [Stay ahead of culture with YouTube Insights.](docs/google/blog/2026-12-03/Stay%20ahead%20of%20culture%20with%20YouTube%20Insights.md)
+- [Add a knowledge and context layer to Gemini with the Neo4j Agent](docs/google/cloud/2026-12-04/Add%20a%20knowledge%20and%20context%20layer%20to%20Gemini%20with%20the%20Neo4j%20Agent.md)
+- [A guide to improve your brand safety](docs/google/cloud/2026-12-04/A%20guide%20to%20improve%20your%20brand%20safety.md)
+- [How GKE customers use Managed Lustre to keep accelerators busy during AI training and inference](docs/google/cloud/2026-12-04/How%20GKE%20customers%20use%20Managed%20Lustre%20to%20keep%20accelerators%20busy%20during%20AI%20training%20and%20inference.md)
+- [Modernizing cross-border payment settlement with Google Cloud Universal Ledger](docs/google/cloud/2026-12-04/Modernizing%20cross-border%20payment%20settlement%20with%20Google%20Cloud%20Universal%20Ledger.md)
+- [Commitment tuning: Training reasoning models without annotated rationales](docs/google/research/2026-12-04/Commitment%20tuning_%20Training%20reasoning%20models%20without%20annotated%20rationales.md)
+- [Moving to post-quantum cryptography: How enterprises can prepare now](docs/google/cloud/2026-12-03/Moving%20to%20post-quantum%20cryptography_%20How%20enterprises%20can%20prepare%20now.md)
 <!-- END:google -->
 
 ### 🔹 NVIDIA News
