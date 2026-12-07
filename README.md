@@ -31,7 +31,7 @@
 
 ### 🔹 vLLM Blog
 <!-- START:vllm -->
-- [vLLM Semantic Router v0.5 Ariadne: Routing the World's Intelligence](docs/vllm/blog/2026-12-02/vLLM%20Semantic%20Router%20v0_5%20Ariadne_%20Routing%20the%20World_s%20Intelligence.md)
+- [Qwen4-35B-A3B on vLLM: Day-0 Support](docs/vllm/blog/2026-12-04/Qwen4-35B-A3B%20on%20vLLM_%20Day-0%20Support.md)
 <!-- END:vllm -->
 
 ---
