@@ -24,9 +24,8 @@
 
 ### 🔹 Hugging Face Blog
 <!-- START:huggingface -->
-- [Molmo 3: Bringing 3D understanding and grounding to an open vision-language model](docs/huggingface/blog/2026-12-03/Molmo%203_%20Bringing%203D%20understanding%20and%20grounding%20to%20an%20open%20vision-language%20model.md)
-- [VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs](docs/huggingface/blog/2026-12-03/VisionPsy2_%20Pushing%20the%20Sub-1B%20Frontier%20for%20On-Device%20VLMs.md)
-- [Evaluating agents entirely on the Hub](docs/huggingface/blog/2026-11-28/Evaluating%20agents%20entirely%20on%20the%20Hub.md)
+- [Ash: a leading Physical AI model built for the edge](docs/huggingface/blog/2026-12-04/Ash_%20a%20leading%20Physical%20AI%20model%20built%20for%20the%20edge.md)
+- [Welcome Qwen 4: Cutting-edge intelligence on-device](docs/huggingface/blog/2026-12-04/Welcome%20Qwen%204_%20Cutting-edge%20intelligence%20on-device.md)
 <!-- END:huggingface -->
 
 ### 🔹 vLLM Blog
