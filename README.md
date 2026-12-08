@@ -18,8 +18,8 @@
 
 ### 🔹 NVIDIA News
 <!-- START:nvidia -->
-- [How NVIDIA NIM Tuning Delivers 2x Throughput for Open Models](docs/nvidia/developer/2026-12-04/How%20NVIDIA%20NIM%20Tuning%20Delivers%202x%20Throughput%20for%20Open%20Models.md)
-- [Measure GPU Compute Efficiency at Scale with NVIDIA Tensor Flop Utilization](docs/nvidia/developer/2026-12-04/Measure%20GPU%20Compute%20Efficiency%20at%20Scale%20with%20NVIDIA%20Tensor%20Flop%20Utilization.md)
+- [American Manufacturing Needs You, NVIDIA’s Suppliers Say](docs/nvidia/blogs/2026-12-07/American%20Manufacturing%20Needs%20You_%20NVIDIA_s%20Suppliers%20Say.md)
+- [NVIDIA Open Models Invite Researchers to Break Ground Across Fields](docs/nvidia/blogs/2026-12-07/NVIDIA%20Open%20Models%20Invite%20Researchers%20to%20Break%20Ground%20Across%20Fields.md)
 <!-- END:nvidia -->
 
 ### 🔹 Hugging Face Blog
