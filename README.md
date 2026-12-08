@@ -24,8 +24,7 @@
 
 ### 🔹 Hugging Face Blog
 <!-- START:huggingface -->
-- [Ash: a leading Physical AI model built for the edge](docs/huggingface/blog/2026-12-04/Ash_%20a%20leading%20Physical%20AI%20model%20built%20for%20the%20edge.md)
-- [Welcome Qwen 4: Cutting-edge intelligence on-device](docs/huggingface/blog/2026-12-04/Welcome%20Qwen%204_%20Cutting-edge%20intelligence%20on-device.md)
+- [Harness Adapters for All, Now!](docs/huggingface/blog/2026-12-07/Harness%20Adapters%20for%20All_%20Now.md)
 <!-- END:huggingface -->
 
 ### 🔹 vLLM Blog
