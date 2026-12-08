@@ -8,12 +8,12 @@
 
 ### 🔹 Google News
 <!-- START:google -->
-- [Add a knowledge and context layer to Gemini with the Neo4j Agent](docs/google/cloud/2026-12-04/Add%20a%20knowledge%20and%20context%20layer%20to%20Gemini%20with%20the%20Neo4j%20Agent.md)
-- [A guide to improve your brand safety](docs/google/cloud/2026-12-04/A%20guide%20to%20improve%20your%20brand%20safety.md)
-- [How GKE customers use Managed Lustre to keep accelerators busy during AI training and inference](docs/google/cloud/2026-12-04/How%20GKE%20customers%20use%20Managed%20Lustre%20to%20keep%20accelerators%20busy%20during%20AI%20training%20and%20inference.md)
-- [Modernizing cross-border payment settlement with Google Cloud Universal Ledger](docs/google/cloud/2026-12-04/Modernizing%20cross-border%20payment%20settlement%20with%20Google%20Cloud%20Universal%20Ledger.md)
-- [Commitment tuning: Training reasoning models without annotated rationales](docs/google/research/2026-12-04/Commitment%20tuning_%20Training%20reasoning%20models%20without%20annotated%20rationales.md)
-- [Moving to post-quantum cryptography: How enterprises can prepare now](docs/google/cloud/2026-12-03/Moving%20to%20post-quantum%20cryptography_%20How%20enterprises%20can%20prepare%20now.md)
+- [How enterprises are scaling agentic work with Gemini 4 Hydrogen and Neon on Google Cloud](docs/google/cloud/2026-12-07/How%20enterprises%20are%20scaling%20agentic%20work%20with%20Gemini%204%20Hydrogen%20and%20Neon%20on%20Google%20Cloud.md)
+- [Join Google and Kaggle’s new AI Evaluation Intensive](docs/google/blog/2026-12-07/Join%20Google%20and%20Kaggle_s%20new%20AI%20Evaluation%20Intensive.md)
+- [Fitbit Edge adds smarter workout controls, automatic bedtime mode, and more.](docs/google/blog/2026-12-07/Fitbit%20Edge%20adds%20smarter%20workout%20controls_%20automatic%20bedtime%20mode_%20and%20more.md)
+- [Pomelli can now turn your photos and video clips into short promo videos.](docs/google/blog/2026-12-07/Pomelli%20can%20now%20turn%20your%20photos%20and%20video%20clips%20into%20short%20promo%20videos.md)
+- [Automating CI/CD and AgentOps for BigQuery data agents](docs/google/cloud/2026-12-07/Automating%20CI_CD%20and%20AgentOps%20for%20BigQuery%20data%20agents.md)
+- [Relive your favorite 2026 moments with Google Photos Recap](docs/google/blog/2026-12-07/Relive%20your%20favorite%202026%20moments%20with%20Google%20Photos%20Recap.md)
 <!-- END:google -->
 
 ### 🔹 NVIDIA News
