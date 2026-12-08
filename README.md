@@ -30,7 +30,7 @@
 
 ### 🔹 vLLM Blog
 <!-- START:vllm -->
-- [Qwen4-35B-A3B on vLLM: Day-0 Support](docs/vllm/blog/2026-12-04/Qwen4-35B-A3B%20on%20vLLM_%20Day-0%20Support.md)
+- [vLLM Sleep Now Gives the Trainer the Whole GPU, Leaving Just 3 MiB](docs/vllm/blog/2026-12-07/vLLM%20Sleep%20Now%20Gives%20the%20Trainer%20the%20Whole%20GPU_%20Leaving%20Just%203%20MiB.md)
 <!-- END:vllm -->
 
 ---
