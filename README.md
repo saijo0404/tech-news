@@ -8,12 +8,22 @@
 
 ### 🔹 Google News
 <!-- START:google -->
-- [How enterprises are scaling agentic work with Gemini 4 Hydrogen and Neon on Google Cloud](docs/google/cloud/2026-12-07/How%20enterprises%20are%20scaling%20agentic%20work%20with%20Gemini%204%20Hydrogen%20and%20Neon%20on%20Google%20Cloud.md)
-- [Join Google and Kaggle’s new AI Evaluation Intensive](docs/google/blog/2026-12-07/Join%20Google%20and%20Kaggle_s%20new%20AI%20Evaluation%20Intensive.md)
-- [Fitbit Edge adds smarter workout controls, automatic bedtime mode, and more.](docs/google/blog/2026-12-07/Fitbit%20Edge%20adds%20smarter%20workout%20controls_%20automatic%20bedtime%20mode_%20and%20more.md)
-- [Pomelli can now turn your photos and video clips into short promo videos.](docs/google/blog/2026-12-07/Pomelli%20can%20now%20turn%20your%20photos%20and%20video%20clips%20into%20short%20promo%20videos.md)
-- [Automating CI/CD and AgentOps for BigQuery data agents](docs/google/cloud/2026-12-07/Automating%20CI_CD%20and%20AgentOps%20for%20BigQuery%20data%20agents.md)
-- [Relive your favorite 2026 moments with Google Photos Recap](docs/google/blog/2026-12-07/Relive%20your%20favorite%202026%20moments%20with%20Google%20Photos%20Recap.md)
+- [Global models, local rivers: our flood forecasting pilot with the WMO](docs/google/research/2026-12-08/Global%20models_%20local%20rivers_%20our%20flood%20forecasting%20pilot%20with%20the%20WMO.md)
+- [Bringing Nano Banana 3 to Google Flow](docs/google/blog/2026-12-08/Bringing%20Nano%20Banana%203%20to%20Google%20Flow.md)
+- [Create and edit images in Search with Nano Banana 3, our best image model yet.](docs/google/blog/2026-12-08/Create%20and%20edit%20images%20in%20Search%20with%20Nano%20Banana%203_%20our%20best%20image%20model%20yet.md)
+- [Create comics with Gemini Notebook.](docs/google/blog/2026-12-08/Create%20comics%20with%20Gemini%20Notebook.md)
+- [Nano Banana 3 comes to Google Pics, bringing layer-based editing and sharper visuals.](docs/google/blog/2026-12-08/Nano%20Banana%203%20comes%20to%20Google%20Pics_%20bringing%20layer-based%20editing%20and%20sharper%20visuals.md)
+- [Introducing Nano Banana 3 and a fresh new image experience in Gemini](docs/google/blog/2026-12-08/Introducing%20Nano%20Banana%203%20and%20a%20fresh%20new%20image%20experience%20in%20Gemini.md)
+- [Nano Banana 3 brings precise creative control to your images](docs/google/blog/2026-12-08/Nano%20Banana%203%20brings%20precise%20creative%20control%20to%20your%20images.md)
+- [Scaling AI solutions in accessibility, food security, health, and wildfires](docs/google/blog/2026-12-08/Scaling%20AI%20solutions%20in%20accessibility_%20food%20security_%20health_%20and%20wildfires.md)
+- [See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.](docs/google/blog/2026-12-08/See%20what%20worked%20in%202026%20before%20you%20plan%202027_%20with%20Ask%20Advisor%20in%20Google%20Analytics.md)
+- [Building a bug-fixing agent that proves its patches and gets better as it learns](docs/google/cloud/2026-12-08/Building%20a%20bug-fixing%20agent%20that%20proves%20its%20patches%20and%20gets%20better%20as%20it%20learns.md)
+- [Developer's guide to Nano Banana 3](docs/google/cloud/2026-12-08/Developer_s%20guide%20to%20Nano%20Banana%203.md)
+- [Introducing Nano Banana 3: Precision and control over every image, at enterprise scale](docs/google/cloud/2026-12-08/Introducing%20Nano%20Banana%203_%20Precision%20and%20control%20over%20every%20image_%20at%20enterprise%20scale.md)
+- [How Airwallex ships real-time AI with Zipline and Bigtable](docs/google/cloud/2026-12-08/How%20Airwallex%20ships%20real-time%20AI%20with%20Zipline%20and%20Bigtable.md)
+- [The ultimate Nano Banana 3 prompting guide](docs/google/cloud/2026-12-08/The%20ultimate%20Nano%20Banana%203%20prompting%20guide.md)
+- [Cloud CISO Perspectives: The CISO’s role in focusing on preparedness, not panic](docs/google/cloud/2026-12-08/Cloud%20CISO%20Perspectives_%20The%20CISO_s%20role%20in%20focusing%20on%20preparedness_%20not%20panic.md)
+- [Nano Banana 3 brings precise creative control to your images](docs/google/deepmind/2026-12-08/Nano%20Banana%203%20brings%20precise%20creative%20control%20to%20your%20images.md)
 <!-- END:google -->
 
 ### 🔹 NVIDIA News
