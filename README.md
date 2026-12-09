@@ -42,7 +42,7 @@
 
 ### 🔹 vLLM Blog
 <!-- START:vllm -->
-- [vLLM Sleep Now Gives the Trainer the Whole GPU, Leaving Just 3 MiB](docs/vllm/blog/2026-12-07/vLLM%20Sleep%20Now%20Gives%20the%20Trainer%20the%20Whole%20GPU_%20Leaving%20Just%203%20MiB.md)
+- [MixFusion in vLLM-Omni: Mixed-Resolution Batching for Diffusion Serving](docs/vllm/blog/2026-12-07/MixFusion%20in%20vLLM-Omni_%20Mixed-Resolution%20Batching%20for%20Diffusion%20Serving.md)
 <!-- END:vllm -->
 
 ---
