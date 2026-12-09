@@ -37,7 +37,7 @@
 
 ### 🔹 Hugging Face Blog
 <!-- START:huggingface -->
-- [Harness Adapters for All, Now!](docs/huggingface/blog/2026-12-07/Harness%20Adapters%20for%20All_%20Now.md)
+- [SPECTER3: Embeddings for scientific search and patent retrieval](docs/huggingface/blog/2026-12-08/SPECTER3_%20Embeddings%20for%20scientific%20search%20and%20patent%20retrieval.md)
 <!-- END:huggingface -->
 
 ### 🔹 vLLM Blog
