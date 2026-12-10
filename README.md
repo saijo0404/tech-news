@@ -37,7 +37,10 @@
 
 ### 🔹 Hugging Face Blog
 <!-- START:huggingface -->
-- [SPECTER3: Embeddings for scientific search and patent retrieval](docs/huggingface/blog/2026-12-08/SPECTER3_%20Embeddings%20for%20scientific%20search%20and%20patent%20retrieval.md)
+- [What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)](docs/huggingface/blog/2026-12-09/What%20You%20Can%20Build%20in%2024%20Hours%20with%20Small%20Language%20Models%20on%20a%20Lenovo%20ThinkStation%20PGX%20_NVIDIA%20GB10.md)
+- [Agents That Wake Up: How CUGA Listens, Acts and Reports Back](docs/huggingface/blog/2026-12-09/Agents%20That%20Wake%20Up_%20How%20CUGA%20Listens_%20Acts%20and%20Reports%20Back.md)
+- [Can Your Agent's Memory Find the Answer? Introducing recall-eval](docs/huggingface/blog/2026-12-09/Can%20Your%20Agent_s%20Memory%20Find%20the%20Answer_%20Introducing%20recall-eval.md)
+- [Post-quantum SSH on the Hub](docs/huggingface/blog/2026-12-08/Post-quantum%20SSH%20on%20the%20Hub.md)
 <!-- END:huggingface -->
 
 ### 🔹 vLLM Blog
