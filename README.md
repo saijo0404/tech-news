@@ -42,7 +42,7 @@
 
 ### 🔹 vLLM Blog
 <!-- START:vllm -->
-- [MixFusion in vLLM-Omni: Mixed-Resolution Batching for Diffusion Serving](docs/vllm/blog/2026-12-07/MixFusion%20in%20vLLM-Omni_%20Mixed-Resolution%20Batching%20for%20Diffusion%20Serving.md)
+- [How vLLM and NVIDIA NIM Accelerate Open Model Inference](docs/vllm/blog/2026-12-09/How%20vLLM%20and%20NVIDIA%20NIM%20Accelerate%20Open%20Model%20Inference.md)
 <!-- END:vllm -->
 
 ---
