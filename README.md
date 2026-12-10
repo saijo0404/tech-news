@@ -28,11 +28,7 @@
 
 ### 🔹 NVIDIA News
 <!-- START:nvidia -->
-- [Evaluating GPU Node Health in AI Factories with NVIDIA Health Validation](docs/nvidia/developer/2026-12-08/Evaluating%20GPU%20Node%20Health%20in%20AI%20Factories%20with%20NVIDIA%20Health%20Validation.md)
-- [Reduce Reference Bias and Improve Splice Junction Detection with NVIDIA Parabricks and DeepSAP](docs/nvidia/developer/2026-12-08/Reduce%20Reference%20Bias%20and%20Improve%20Splice%20Junction%20Detection%20with%20NVIDIA%20Parabricks%20and%20DeepSAP.md)
-- [Run Global Kilometer-Scale Weather Simulations with 50x More Energy Efficiency](docs/nvidia/developer/2026-12-08/Run%20Global%20Kilometer-Scale%20Weather%20Simulations%20with%2050x%20More%20Energy%20Efficiency.md)
-- [Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA](docs/nvidia/blogs/2026-12-08/Perplexity%20Computer%20Runs%20on%20NVIDIA%20Accelerated%20Computing_%20Speeding%20Productivity%20at%20NVIDIA.md)
-- [Scale Coding Agents with Amazon Ergo on NVIDIA Vera Rubin and NVIDIA Blackwell](docs/nvidia/developer/2026-12-08/Scale%20Coding%20Agents%20with%20Amazon%20Ergo%20on%20NVIDIA%20Vera%20Rubin%20and%20NVIDIA%20Blackwell.md)
+- [Solve NCCL Communication Issues Faster with Runtime Diagnostics](docs/nvidia/developer/2026-12-09/Solve%20NCCL%20Communication%20Issues%20Faster%20with%20Runtime%20Diagnostics.md)
 <!-- END:nvidia -->
 
 ### 🔹 Hugging Face Blog
