@@ -42,10 +42,12 @@
 
 ### 🔹 Hugging Face Blog
 <!-- START:huggingface -->
-- [What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)](docs/huggingface/blog/2026-12-09/What%20You%20Can%20Build%20in%2024%20Hours%20with%20Small%20Language%20Models%20on%20a%20Lenovo%20ThinkStation%20PGX%20_NVIDIA%20GB10.md)
-- [Agents That Wake Up: How CUGA Listens, Acts and Reports Back](docs/huggingface/blog/2026-12-09/Agents%20That%20Wake%20Up_%20How%20CUGA%20Listens_%20Acts%20and%20Reports%20Back.md)
-- [Can Your Agent's Memory Find the Answer? Introducing recall-eval](docs/huggingface/blog/2026-12-09/Can%20Your%20Agent_s%20Memory%20Find%20the%20Answer_%20Introducing%20recall-eval.md)
-- [Post-quantum SSH on the Hub](docs/huggingface/blog/2026-12-08/Post-quantum%20SSH%20on%20the%20Hub.md)
+- [The Open Data Behind Nemotron Models](docs/huggingface/blog/2026-12-10/The%20Open%20Data%20Behind%20Nemotron%20Models.md)
+- [Training the next Olmo with Google Cloud TPUs](docs/huggingface/blog/2026-12-10/Training%20the%20next%20Olmo%20with%20Google%20Cloud%20TPUs.md)
+- [QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU](docs/huggingface/blog/2026-12-10/QVAC%20TranscribePsy2_%20More%20Accurate%20Multilingual%20Speech%20Recognition_%20from%20Phone%20to%20GPU.md)
+- [Phonon TTS now speaks 15 languages](docs/huggingface/blog/2026-12-10/Phonon%20TTS%20now%20speaks%2015%20languages.md)
+- [Accelerating Color’s beta development with open models](docs/huggingface/blog/2026-12-10/Accelerating%20Color_s%20beta%20development%20with%20open%20models.md)
+- [Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations](docs/huggingface/blog/2026-12-10/Open_%20Standardized%20Reporting%20for%20the%20EU%20AI%20Office_s%20Harmful%20Manipulation%20Evaluations.md)
 <!-- END:huggingface -->
 
 ### 🔹 vLLM Blog
