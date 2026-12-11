@@ -32,7 +32,8 @@
 
 ### 🔹 NVIDIA News
 <!-- START:nvidia -->
-- [Solve NCCL Communication Issues Faster with Runtime Diagnostics](docs/nvidia/developer/2026-12-09/Solve%20NCCL%20Communication%20Issues%20Faster%20with%20Runtime%20Diagnostics.md)
+- [Develop NVIDIA OptiX Applications Faster with MockOptix](docs/nvidia/developer/2026-12-10/Develop%20NVIDIA%20OptiX%20Applications%20Faster%20with%20MockOptix.md)
+- [How to Evaluate Autonomous Vehicle Behavior and Safety Performance with NVIDIA Halos SAFE](docs/nvidia/developer/2026-12-10/How%20to%20Evaluate%20Autonomous%20Vehicle%20Behavior%20and%20Safety%20Performance%20with%20NVIDIA%20Halos%20SAFE.md)
 <!-- END:nvidia -->
 
 ### 🔹 Hugging Face Blog
