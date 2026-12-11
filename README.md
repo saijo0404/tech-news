@@ -50,7 +50,8 @@
 
 ### 🔹 vLLM Blog
 <!-- START:vllm -->
-- [How vLLM and NVIDIA NIM Accelerate Open Model Inference](docs/vllm/blog/2026-12-09/How%20vLLM%20and%20NVIDIA%20NIM%20Accelerate%20Open%20Model%20Inference.md)
+- [Optimizing Kimi K3.1 Pro on NVIDIA Vera Rubin: Up to 8× the Throughput of GB300](docs/vllm/blog/2026-12-10/Optimizing%20Kimi%20K3_1%20Pro%20on%20NVIDIA%20Vera%20Rubin_%20Up%20to%208_%20the%20Throughput%20of%20GB300.md)
+- [ZAYA1.5-8B-Diffusion on vLLM: Drafting and Verifying in One Forward Pass](docs/vllm/blog/2026-12-10/ZAYA1_5-8B-Diffusion%20on%20vLLM_%20Drafting%20and%20Verifying%20in%20One%20Forward%20Pass.md)
 <!-- END:vllm -->
 
 ---
