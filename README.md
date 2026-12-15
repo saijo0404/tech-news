@@ -49,8 +49,7 @@
 
 ### 🔹 vLLM Blog
 <!-- START:vllm -->
-- [Optimizing Kimi K3.1 Pro on NVIDIA Vera Rubin: Up to 8× the Throughput of GB300](docs/vllm/blog/2026-12-10/Optimizing%20Kimi%20K3_1%20Pro%20on%20NVIDIA%20Vera%20Rubin_%20Up%20to%208_%20the%20Throughput%20of%20GB300.md)
-- [ZAYA1.5-8B-Diffusion on vLLM: Drafting and Verifying in One Forward Pass](docs/vllm/blog/2026-12-10/ZAYA1_5-8B-Diffusion%20on%20vLLM_%20Drafting%20and%20Verifying%20in%20One%20Forward%20Pass.md)
+- [Serving DeepSeek-V4.1-Flash on Atlas 950 SuperPoD with vLLM Ascend](docs/vllm/blog/2026-12-14/Serving%20DeepSeek-V4_1-Flash%20on%20Atlas%20950%20SuperPoD%20with%20vLLM%20Ascend.md)
 <!-- END:vllm -->
 
 ---
