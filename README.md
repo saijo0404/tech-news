@@ -39,12 +39,9 @@
 
 ### 🔹 Hugging Face Blog
 <!-- START:huggingface -->
-- [The Open Data Behind Nemotron Models](docs/huggingface/blog/2026-12-10/The%20Open%20Data%20Behind%20Nemotron%20Models.md)
-- [Training the next Olmo with Google Cloud TPUs](docs/huggingface/blog/2026-12-10/Training%20the%20next%20Olmo%20with%20Google%20Cloud%20TPUs.md)
-- [QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU](docs/huggingface/blog/2026-12-10/QVAC%20TranscribePsy2_%20More%20Accurate%20Multilingual%20Speech%20Recognition_%20from%20Phone%20to%20GPU.md)
-- [Phonon TTS now speaks 15 languages](docs/huggingface/blog/2026-12-10/Phonon%20TTS%20now%20speaks%2015%20languages.md)
-- [Accelerating Color’s beta development with open models](docs/huggingface/blog/2026-12-10/Accelerating%20Color_s%20beta%20development%20with%20open%20models.md)
-- [Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations](docs/huggingface/blog/2026-12-10/Open_%20Standardized%20Reporting%20for%20the%20EU%20AI%20Office_s%20Harmful%20Manipulation%20Evaluations.md)
+- [Programmatic Inference: Compiling Requests into Self-Verifying Programs](docs/huggingface/blog/2026-12-14/Programmatic%20Inference_%20Compiling%20Requests%20into%20Self-Verifying%20Programs.md)
+- [Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?](docs/huggingface/blog/2026-12-11/Swarms_%20Solos_%20Messageboards_%20and%20Artifactory_%20When%20does%20it%20help%20to%20let%20a%20swarm%20talk.md)
+- [Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets](docs/huggingface/blog/2026-12-11/Petabyte-scale%20streaming%20copy%20from%20Amazon%20S3%20to%20Hugging%20Face%20Buckets.md)
 <!-- END:huggingface -->
 
 ### 🔹 vLLM Blog
