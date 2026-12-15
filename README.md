@@ -36,8 +36,10 @@
 
 ### 🔹 NVIDIA News
 <!-- START:nvidia -->
-- [Develop NVIDIA OptiX Applications Faster with MockOptix](docs/nvidia/developer/2026-12-10/Develop%20NVIDIA%20OptiX%20Applications%20Faster%20with%20MockOptix.md)
-- [How to Evaluate Autonomous Vehicle Behavior and Safety Performance with NVIDIA Halos SAFE](docs/nvidia/developer/2026-12-10/How%20to%20Evaluate%20Autonomous%20Vehicle%20Behavior%20and%20Safety%20Performance%20with%20NVIDIA%20Halos%20SAFE.md)
+- [What Should Companies Invest in When AI Models Keep Getting Better?](docs/nvidia/blogs/2026-12-14/What%20Should%20Companies%20Invest%20in%20When%20AI%20Models%20Keep%20Getting%20Better.md)
+- [NVIDIA TensorRT LLM Delivers Fastest MLPerf v6.1 RL Training on NVIDIA Vera Rubin](docs/nvidia/developer/2026-12-14/NVIDIA%20TensorRT%20LLM%20Delivers%20Fastest%20MLPerf%20v6_1%20RL%20Training%20on%20NVIDIA%20Vera%20Rubin.md)
+- [Discover Reusable MIP Algorithms with Coding Agents and NVIDIA cuOpt](docs/nvidia/developer/2026-12-14/Discover%20Reusable%20MIP%20Algorithms%20with%20Coding%20Agents%20and%20NVIDIA%20cuOpt.md)
+- [Serve More Shoppers at Once: Scale Your Retail AI Assistant with NVIDIA Nemotron](docs/nvidia/developer/2026-12-11/Serve%20More%20Shoppers%20at%20Once_%20Scale%20Your%20Retail%20AI%20Assistant%20with%20NVIDIA%20Nemotron.md)
 <!-- END:nvidia -->
 
 ### 🔹 Hugging Face Blog
