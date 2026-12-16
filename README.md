@@ -31,10 +31,8 @@
 
 ### 🔹 NVIDIA News
 <!-- START:nvidia -->
-- [What Should Companies Invest in When AI Models Keep Getting Better?](docs/nvidia/blogs/2026-12-14/What%20Should%20Companies%20Invest%20in%20When%20AI%20Models%20Keep%20Getting%20Better.md)
-- [NVIDIA TensorRT LLM Delivers Fastest MLPerf v6.1 RL Training on NVIDIA Vera Rubin](docs/nvidia/developer/2026-12-14/NVIDIA%20TensorRT%20LLM%20Delivers%20Fastest%20MLPerf%20v6_1%20RL%20Training%20on%20NVIDIA%20Vera%20Rubin.md)
-- [Discover Reusable MIP Algorithms with Coding Agents and NVIDIA cuOpt](docs/nvidia/developer/2026-12-14/Discover%20Reusable%20MIP%20Algorithms%20with%20Coding%20Agents%20and%20NVIDIA%20cuOpt.md)
-- [Serve More Shoppers at Once: Scale Your Retail AI Assistant with NVIDIA Nemotron](docs/nvidia/developer/2026-12-11/Serve%20More%20Shoppers%20at%20Once_%20Scale%20Your%20Retail%20AI%20Assistant%20with%20NVIDIA%20Nemotron.md)
+- [What’s New for Game Developers: DirectX Shader Model 6.10 and RTX Mega Geometry](docs/nvidia/developer/2026-12-15/What_s%20New%20for%20Game%20Developers_%20DirectX%20Shader%20Model%206_10%20and%20RTX%20Mega%20Geometry.md)
+- [NVIDIA Nemotron 3.5 Decision Brings Fast, Accurate Decisions to AI Agents](docs/nvidia/developer/2026-12-15/NVIDIA%20Nemotron%203_5%20Decision%20Brings%20Fast_%20Accurate%20Decisions%20to%20AI%20Agents.md)
 <!-- END:nvidia -->
 
 ### 🔹 Hugging Face Blog
