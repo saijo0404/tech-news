@@ -5,16 +5,17 @@
 - **原文連結**: https://cloud.google.com/blog/products/ai-machine-learning/how-pyltech-automated-its-project-delivery-governance-with-the-gemini-agent/
 
 ## 核心主題
-Pyl.Tech 利用 Google Gemini Agent 整合超過 20 個資料來源，自動化專案交付治理流程，在首三週保護了約 6% 的專案利潤，並節省了工程師主管每週約 8 小時的手動追蹤時間。
+Pyl.Tech 透過連接超過 20 個資料來源並使用 Gemini Agent 自動化專案交付治理，成功保護專案利潤並大幅節省管理時間。
 
 ## 關鍵重點
-- **資料整合**: 連接 HubSpot、CPQ、ERP、BigQuery、Jira 及 Google Workspace 等系統，解決跨系統資料斷層導致的利潤流失問題。
-- **自動化工作流**: 從專案啟動到結案，Gemini Agent 自動處理專案追蹤資料夾建立、開會會議排程、每週進度追蹤、里程碑結算及利潤對照等流程。
-- **財務安全規範**: 嚴格遵循「Gemini Agent 不進行財務計算」的原則，所有財務計算由 BigQuery 公式與 Python 腳本負責，確保財務準確性與合規性。
-- **可重複使用的技能**: 將治理流程編譯為可重複使用的技能（Delivery Skill），搭配定時任務執行，無需額外後端編碼。
-- **實際成效**: 首三週保護 6% 專案利潤，每週節省 8 小時人工追蹤時間，並建立未來擴展至其他專案與團隊的基礎架構。
+- **保護專案利潤**：首三週內保護約 6% 的專案利潤，透過早期偵測預算偏差和範圍蔓延
+- **節省管理時間**：工程總監每週節省約 8 小時的手動追蹤、時薪追蹤和試算表對帳時間
+- **無需新後端代碼**：重用現有 Model Context Protocol (MCP) 伺服器，將治理流程轉化為可重複使用的技能
+- **連接多系統**：整合 HubSpot、CPQ、ERP、BigQuery、Jira 及 Google Workspace 等超過 20 個資料來源
+- **財務計算由 Python 腳本處理**：確保 Gemini Agent 不直接進行財務計算，由 BigQuery 公式和 Python 腳本負責
+- **自動化完整流程**：從專案啟動、每週追蹤、里程碑結算到專案結案的完整自動化治理流程
 
 ## 結論
-Pyl.Tech 的案例證明，透過將現有系統與 Gemini Agent 整合，並將其治理流程編譯為可重複使用的技能，企業可以大幅降低行政成本、提升財務準確性，並為其他團隊提供可複製的自動化範本。
+Pyl.Tech 的作法為其他組織提供了可複製的範例，展示如何透過 Gemini Agent 將效率提升並節省行政工作，如同過去在程式碼和內容創作上的應用一樣。
 
 ---

@@ -5,12 +5,18 @@
 - **原文連結**: https://cloud.google.com/blog/products/networking/gke-granular-nat/
 
 ## 核心主題
-Google 推出了 GKE 細粒度 NAT (granular NAT)，允許每個 Kubernetes 命名空間擁有獨立的出站 IP 地址，無需使用代理fleet。
+Google Cloud 推出 GKE 細粒度 NAT（Granular NAT）功能，讓每個 Kubernetes 命名空間都能獲得可預測的出站 IP 地址，無需維護額外的代理fleet。
 
 ## 關鍵重點
-- GKE 細粒度 NAT 將源基礎 NAT 的粒度擴展到 Kubernetes 命名空間，每個命名空間可以分配獨立的靜態外部 IP 地址或私人 NAT 子網。
-- 使用 CloudNATGateway 和 TrafficSelector 兩個集群範圍的自訂資源來實現命名空間級別的出站隔離，無需管理代理fleet。
-- 支持四種核心部署模式：每個命名空間的公共 IP、專用私人 NAT 子網、同時路由互聯網和上雲流量、以及跨多個集群共享 Cloud NAT 閘道。
+- **問題背景**：傳統節點級 NAT 將同一節點上的所有 Pod 映射到單一共享 IP，導致不同命名空間的流量無法被上游防火牆區分。
+- **解決方案**：GKE 細粒度 NAT 將 NAT 粒度擴展到 Kubernetes 命名空間層級，每個命名空間可分配獨立的靜態外部 IP 或私有 NAT 子網。
+- **實現方式**：透過原生 Kubernetes 自訂資源（CloudNATGateway 和 TrafficSelector）配置，無需管理代理fleet或手動排除 CIDR。
+- **四大應用場景**：
+  1. 為不同命名空間分配獨立的靜態公共 IP，滿足外部合作夥伴防火牆要求
+  2. 為混合網絡分配專屬私有 NAT 子網，避免 IP 耗盡或 CIDR 重疊
+  3. 同一命名空間同時路由互聯網流量和上雲流量
+  4. 多個集群共享同一個 Cloud NAT 閘道，確保跨集群的一致性出站 IP
 
 ## 結論
-這項功能簡化了 Kubernetes 命名空間的出站 IP 管理，使企業能夠更輕鬆地實現網絡隔離和可預測性，無需額外的網絡跳數或操作負擔。
+GKE 細粒度 NAT 透過原生 Kubernetes 資源實現命名級別出站 IP 隔離，解決了傳統方案需要額外代理fleet的複雜性，簡化了雲端遷移過程，並為混合環境提供了更靈活的網絡管理方案。
+---

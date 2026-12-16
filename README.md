@@ -44,7 +44,10 @@
 
 ### 🔹 vLLM Blog
 <!-- START:vllm -->
-- [Serving DeepSeek-V4.1-Flash on Atlas 950 SuperPoD with vLLM Ascend](docs/vllm/blog/2026-12-14/Serving%20DeepSeek-V4_1-Flash%20on%20Atlas%20950%20SuperPoD%20with%20vLLM%20Ascend.md)
+- [Scaling Kimi K3.1 Pro on AMD Instinct MI355X with Multi-Node Disaggregated Inference in vLLM](docs/vllm/blog/2026-12-16/Scaling%20Kimi%20K3_1%20Pro%20on%20AMD%20Instinct%20MI355X%20with%20Multi-Node%20Disaggregated%20Inference%20in%20vLLM.md)
+- [When the Trace Blamed All-Reduce: Checking a Profiler Against Physical Bounds in vLLM](docs/vllm/blog/2026-12-15/When%20the%20Trace%20Blamed%20All-Reduce_%20Checking%20a%20Profiler%20Against%20Physical%20Bounds%20in%20vLLM.md)
+- [Split, Share, Compress: How vLLM Attention Backends Read the KV Cache on AMD Radeon](docs/vllm/blog/2026-12-14/Split_%20Share_%20Compress_%20How%20vLLM%20Attention%20Backends%20Read%20the%20KV%20Cache%20on%20AMD%20Radeon.md)
+- [Cov-EPLB: Covariance-Aware Expert Load Balancing for MoE Serving in vLLM](docs/vllm/blog/2026-12-12/Cov-EPLB_%20Covariance-Aware%20Expert%20Load%20Balancing%20for%20MoE%20Serving%20in%20vLLM.md)
 <!-- END:vllm -->
 
 ---
