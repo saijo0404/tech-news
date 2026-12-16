@@ -60,9 +60,11 @@
 
 ### 🔹 Hugging Face Blog
 <!-- START:huggingface -->
-- [Programmatic Inference: Compiling Requests into Self-Verifying Programs](docs/huggingface/blog/2026-12-14/Programmatic%20Inference_%20Compiling%20Requests%20into%20Self-Verifying%20Programs.md)
-- [Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?](docs/huggingface/blog/2026-12-11/Swarms_%20Solos_%20Messageboards_%20and%20Artifactory_%20When%20does%20it%20help%20to%20let%20a%20swarm%20talk.md)
-- [Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets](docs/huggingface/blog/2026-12-11/Petabyte-scale%20streaming%20copy%20from%20Amazon%20S3%20to%20Hugging%20Face%20Buckets.md)
+- [NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs](docs/huggingface/blog/2026-12-15/NVIDIA%20Kumo-Labs%20Tabular%20Language%20Prediction%20Model%20Brings%20Tabular%20In-Context%20Learning%20to%20LLMs.md)
+- [Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation](docs/huggingface/blog/2026-12-15/Ash%20drives%20a%20real%20robot%20arm%20from%20an%208%20GB%20Jetson_%20with%20skills%20learned%20in%20simulation.md)
+- [Building Robust and Domain-Adapted Tabular Foundation Models](docs/huggingface/blog/2026-12-15/Building%20Robust%20and%20Domain-Adapted%20Tabular%20Foundation%20Models.md)
+- [Introducing Diffusers.js: local image, video and music generation in your browser](docs/huggingface/blog/2026-12-15/Introducing%20Diffusers_js_%20local%20image_%20video%20and%20music%20generation%20in%20your%20browser.md)
+- [Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB](docs/huggingface/blog/2026-12-15/Phonon%20gets%20smaller_%20open-sourcing%20three%20Text-to-Speech%20models%20from%2012%20MB%20to%2022%20MB.md)
 <!-- END:huggingface -->
 
 ### 🔹 vLLM Blog
