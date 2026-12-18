@@ -75,10 +75,8 @@
 
 ### 🔹 vLLM Blog
 <!-- START:vllm -->
-- [Scaling Kimi K3.1 Pro on AMD Instinct MI355X with Multi-Node Disaggregated Inference in vLLM](docs/vllm/blog/2026-12-16/Scaling%20Kimi%20K3_1%20Pro%20on%20AMD%20Instinct%20MI355X%20with%20Multi-Node%20Disaggregated%20Inference%20in%20vLLM.md)
-- [When the Trace Blamed All-Reduce: Checking a Profiler Against Physical Bounds in vLLM](docs/vllm/blog/2026-12-15/When%20the%20Trace%20Blamed%20All-Reduce_%20Checking%20a%20Profiler%20Against%20Physical%20Bounds%20in%20vLLM.md)
-- [Split, Share, Compress: How vLLM Attention Backends Read the KV Cache on AMD Radeon](docs/vllm/blog/2026-12-14/Split_%20Share_%20Compress_%20How%20vLLM%20Attention%20Backends%20Read%20the%20KV%20Cache%20on%20AMD%20Radeon.md)
-- [Cov-EPLB: Covariance-Aware Expert Load Balancing for MoE Serving in vLLM](docs/vllm/blog/2026-12-12/Cov-EPLB_%20Covariance-Aware%20Expert%20Load%20Balancing%20for%20MoE%20Serving%20in%20vLLM.md)
+- [vLLM-GR in Production: Serving OneTrans at TikTok](docs/vllm/blog/2026-12-16/vLLM-GR%20in%20Production_%20Serving%20OneTrans%20at%20TikTok.md)
+- [Zero Mismatch Across NVIDIA GPUs and Atlas 950 on DeepSeek-V4.1-Flash](docs/vllm/blog/2026-12-15/Zero%20Mismatch%20Across%20NVIDIA%20GPUs%20and%20Atlas%20950%20on%20DeepSeek-V4_1-Flash.md)
 <!-- END:vllm -->
 
 ---
