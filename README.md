@@ -59,11 +59,13 @@
 
 ### 🔹 Hugging Face Blog
 <!-- START:huggingface -->
-- [NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs](docs/huggingface/blog/2026-12-15/NVIDIA%20Kumo-Labs%20Tabular%20Language%20Prediction%20Model%20Brings%20Tabular%20In-Context%20Learning%20to%20LLMs.md)
-- [Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation](docs/huggingface/blog/2026-12-15/Ash%20drives%20a%20real%20robot%20arm%20from%20an%208%20GB%20Jetson_%20with%20skills%20learned%20in%20simulation.md)
-- [Building Robust and Domain-Adapted Tabular Foundation Models](docs/huggingface/blog/2026-12-15/Building%20Robust%20and%20Domain-Adapted%20Tabular%20Foundation%20Models.md)
-- [Introducing Diffusers.js: local image, video and music generation in your browser](docs/huggingface/blog/2026-12-15/Introducing%20Diffusers_js_%20local%20image_%20video%20and%20music%20generation%20in%20your%20browser.md)
-- [Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB](docs/huggingface/blog/2026-12-15/Phonon%20gets%20smaller_%20open-sourcing%20three%20Text-to-Speech%20models%20from%2012%20MB%20to%2022%20MB.md)
+- [Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents](docs/huggingface/blog/2026-12-17/Fine-Tuning%20NVIDIA%20Nemotron%203_5%20Decision%20for%20Model%20Handoff%20in%20Agents.md)
+- [Adding segmentation and text-free pointing to vLLM for Molmo 3](docs/huggingface/blog/2026-12-17/Adding%20segmentation%20and%20text-free%20pointing%20to%20vLLM%20for%20Molmo%203.md)
+- [Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch](docs/huggingface/blog/2026-12-17/Granite%20Switch%204_1_2_%20Augmenting%20Frontier%20Models%20with%20Granite%20Switch.md)
+- [Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness](docs/huggingface/blog/2026-12-17/Mapping%20the%20AI%20Evaluation%20Ecosystem_%20Expertise_%20Access%20and%20Openness.md)
+- [SmolSwarm: learning to collaborate through self-distillation](docs/huggingface/blog/2026-12-17/SmolSwarm_%20learning%20to%20collaborate%20through%20self-distillation.md)
+- [Hugging Face Memo Series](docs/huggingface/blog/2026-12-16/Hugging%20Face%20Memo%20Series.md)
+- [tokenizers v1.0.0: Faster. Correct. Everywhere.](docs/huggingface/blog/2026-12-16/tokenizers%20v1_0_0_%20Faster_%20Correct_%20Everywhere.md)
 <!-- END:huggingface -->
 
 ### 🔹 vLLM Blog
