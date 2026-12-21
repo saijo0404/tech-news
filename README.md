@@ -30,13 +30,8 @@
 
 ### 🔹 Hugging Face Blog
 <!-- START:huggingface -->
-- [Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents](docs/huggingface/blog/2026-12-17/Fine-Tuning%20NVIDIA%20Nemotron%203_5%20Decision%20for%20Model%20Handoff%20in%20Agents.md)
-- [Adding segmentation and text-free pointing to vLLM for Molmo 3](docs/huggingface/blog/2026-12-17/Adding%20segmentation%20and%20text-free%20pointing%20to%20vLLM%20for%20Molmo%203.md)
-- [Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch](docs/huggingface/blog/2026-12-17/Granite%20Switch%204_1_2_%20Augmenting%20Frontier%20Models%20with%20Granite%20Switch.md)
-- [Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness](docs/huggingface/blog/2026-12-17/Mapping%20the%20AI%20Evaluation%20Ecosystem_%20Expertise_%20Access%20and%20Openness.md)
-- [SmolSwarm: learning to collaborate through self-distillation](docs/huggingface/blog/2026-12-17/SmolSwarm_%20learning%20to%20collaborate%20through%20self-distillation.md)
-- [Hugging Face Memo Series](docs/huggingface/blog/2026-12-16/Hugging%20Face%20Memo%20Series.md)
-- [tokenizers v1.0.0: Faster. Correct. Everywhere.](docs/huggingface/blog/2026-12-16/tokenizers%20v1_0_0_%20Faster_%20Correct_%20Everywhere.md)
+- [Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters](docs/huggingface/blog/2026-12-18/Arabic%20ASR%20with%20NVIDIA%20Nemotron%203_5%20Transcribe_%20Why%20the%20Prompt%20Language%20Matters.md)
+- [The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level](docs/huggingface/blog/2026-12-18/The%20finest%20Qwen4%20harness%20adapters_%20a%20single%20LoRA%20adapter%20for%20efficient%20agentic%20coding%20at%20every%20reasoning%20level.md)
 <!-- END:huggingface -->
 
 ### 🔹 vLLM Blog
