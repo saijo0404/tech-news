@@ -47,14 +47,7 @@
 
 ### 🔹 NVIDIA News
 <!-- START:nvidia -->
-- [Fine-Tune NVIDIA Nemotron 3.5 Decision with PyTorch](docs/nvidia/developer/2026-12-17/Fine-Tune%20NVIDIA%20Nemotron%203_5%20Decision%20with%20PyTorch.md)
-- [Flexible Floating Point Precision and Analysis in CCCL](docs/nvidia/developer/2026-12-17/Flexible%20Floating%20Point%20Precision%20and%20Analysis%20in%20CCCL.md)
-- [Ground Agents in Business Context with NVIDIA Auto-Ontology](docs/nvidia/developer/2026-12-17/Ground%20Agents%20in%20Business%20Context%20with%20NVIDIA%20Auto-Ontology.md)
-- [Controlling and Tracing Durable Simulation Agents with OpenShell and NVIDIA NeMo Relay](docs/nvidia/developer/2026-12-17/Controlling%20and%20Tracing%20Durable%20Simulation%20Agents%20with%20OpenShell%20and%20NVIDIA%20NeMo%20Relay.md)
-- [Cut Diffusion Model Latency on RTX GPUs with Torch-TensorRT-RTX](docs/nvidia/developer/2026-12-17/Cut%20Diffusion%20Model%20Latency%20on%20RTX%20GPUs%20with%20Torch-TensorRT-RTX.md)
-- [Streaming Market Data at Scale with NVIDIA Holoscan Finance](docs/nvidia/developer/2026-12-16/Streaming%20Market%20Data%20at%20Scale%20with%20NVIDIA%20Holoscan%20Finance.md)
-- [Making Agentic Artifact Distribution More Secure with Verifiable, OCI-Packaged Skills](docs/nvidia/developer/2026-12-16/Making%20Agentic%20Artifact%20Distribution%20More%20Secure%20with%20Verifiable_%20OCI-Packaged%20Skills.md)
-- [Build Your Next AI Project Using Open Models on NVIDIA Jetson](docs/nvidia/developer/2026-12-16/Build%20Your%20Next%20AI%20Project%20Using%20Open%20Models%20on%20NVIDIA%20Jetson.md)
+- [Run Any Inference Engine in Its Own Container with a More Modular Dynamo](docs/nvidia/developer/2026-12-18/Run%20Any%20Inference%20Engine%20in%20Its%20Own%20Container%20with%20a%20More%20Modular%20Dynamo.md)
 <!-- END:nvidia -->
 
 ### 🔹 Hugging Face Blog
