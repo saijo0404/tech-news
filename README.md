@@ -41,8 +41,8 @@
 
 ### 🔹 vLLM Blog
 <!-- START:vllm -->
-- [vLLM-GR in Production: Serving OneTrans at TikTok](docs/vllm/blog/2026-12-16/vLLM-GR%20in%20Production_%20Serving%20OneTrans%20at%20TikTok.md)
-- [Zero Mismatch Across NVIDIA GPUs and Atlas 950 on DeepSeek-V4.1-Flash](docs/vllm/blog/2026-12-15/Zero%20Mismatch%20Across%20NVIDIA%20GPUs%20and%20Atlas%20950%20on%20DeepSeek-V4_1-Flash.md)
+- [Don't Let One NPU Stall Your MoE Cluster: Inside vLLM Ascend's Async EPLB](docs/vllm/blog/2026-12-18/Don_t%20Let%20One%20NPU%20Stall%20Your%20MoE%20Cluster_%20Inside%20vLLM%20Ascend_s%20Async%20EPLB.md)
+- [Toward Zero-Mismatch RL on Any Mix of NVIDIA GPUs](docs/vllm/blog/2026-12-18/Toward%20Zero-Mismatch%20RL%20on%20Any%20Mix%20of%20NVIDIA%20GPUs.md)
 <!-- END:vllm -->
 
 ---
