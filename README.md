@@ -8,19 +8,10 @@
 
 ### 🔹 Google News
 <!-- START:google -->
-- [Why Europe’s search data sharing mandate puts users’ privacy at risk](docs/google/research/2026-12-18/Why%20Europe_s%20search%20data%20sharing%20mandate%20puts%20users_%20privacy%20at%20risk.md)
-- [Reduce your AI spend and accelerate coding agent development with Spanner Graph](docs/google/cloud/2026-12-18/Reduce%20your%20AI%20spend%20and%20accelerate%20coding%20agent%20development%20with%20Spanner%20Graph.md)
-- [How 10 cybersecurity startups are turning autonomous defense into a growth engine](docs/google/cloud/2026-12-18/How%2010%20cybersecurity%20startups%20are%20turning%20autonomous%20defense%20into%20a%20growth%20engine.md)
-- [How our field engineers fixed production issues faster with real-time agent evaluation](docs/google/cloud/2026-12-18/How%20our%20field%20engineers%20fixed%20production%20issues%20faster%20with%20real-time%20agent%20evaluation.md)
-- [Mathematical proof discovery with Gemini](docs/google/research/2026-12-18/Mathematical%20proof%20discovery%20with%20Gemini.md)
-- [The year in Google Cloud - 2026](docs/google/cloud/2026-12-18/The%20year%20in%20Google%20Cloud%20-%202026.md)
-- [Interoperability and choice in the agentic era](docs/google/cloud/2026-12-18/Interoperability%20and%20choice%20in%20the%20agentic%20era.md)
-- [Looker brings governed business metrics to the Data agent in ChatGPT Work](docs/google/cloud/2026-12-18/Looker%20brings%20governed%20business%20metrics%20to%20the%20Data%20agent%20in%20ChatGPT%20Work.md)
-- [88+ top gen AI how-to guides for enterprise](docs/google/cloud/2026-12-18/88_%20top%20gen%20AI%20how-to%20guides%20for%20enterprise.md)
-- [Beyond the bottleneck: Rapid AI prototyping with Model Specializer](docs/google/research/2026-12-18/Beyond%20the%20bottleneck_%20Rapid%20AI%20prototyping%20with%20Model%20Specializer.md)
-- [Co-designing fully open frontier AI on Cloud TPUs with Ai2 (Allen Institute for AI)](docs/google/cloud/2026-12-18/Co-designing%20fully%20open%20frontier%20AI%20on%20Cloud%20TPUs%20with%20Ai2%20_Allen%20Institute%20for%20AI.md)
-- [Google’s 2026 year in review: Research breakthroughs for the agentic era](docs/google/blog/2026-12-18/Google_s%202026%20year%20in%20review_%20Research%20breakthroughs%20for%20the%20agentic%20era.md)
-- [Introducing Gemini Helium](docs/google/blog/2026-12-18/Introducing%20Gemini%20Helium.md)
+- [Spot market shifts faster with Google Trends in Ask Advisor.](docs/google/blog/2026-12-21/Spot%20market%20shifts%20faster%20with%20Google%20Trends%20in%20Ask%20Advisor.md)
+- [What’s new in AI infrastructure and orchestration in December](docs/google/cloud/2026-12-21/What_s%20new%20in%20AI%20infrastructure%20and%20orchestration%20in%20December.md)
+- [Cloud CISO Perspectives: 3 cloud security lessons from 2026](docs/google/cloud/2026-12-21/Cloud%20CISO%20Perspectives_%203%20cloud%20security%20lessons%20from%202026.md)
+- [70 of our most helpful tips and prompts of 2026](docs/google/blog/2026-12-21/70%20of%20our%20most%20helpful%20tips%20and%20prompts%20of%202026.md)
 <!-- END:google -->
 
 ### 🔹 NVIDIA News
