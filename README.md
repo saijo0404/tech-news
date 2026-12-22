@@ -21,8 +21,8 @@
 
 ### 🔹 Hugging Face Blog
 <!-- START:huggingface -->
-- [Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters](docs/huggingface/blog/2026-12-18/Arabic%20ASR%20with%20NVIDIA%20Nemotron%203_5%20Transcribe_%20Why%20the%20Prompt%20Language%20Matters.md)
-- [The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level](docs/huggingface/blog/2026-12-18/The%20finest%20Qwen4%20harness%20adapters_%20a%20single%20LoRA%20adapter%20for%20efficient%20agentic%20coding%20at%20every%20reasoning%20level.md)
+- [Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters](docs/huggingface/blog/2026-12-21/Up%20to%204_5x%20faster%20LFM3%20on%20laptops%20and%20phones%20with%20DFlash2%20drafters.md)
+- [From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano](docs/huggingface/blog/2026-12-21/From%20Prompt%20to%20Action_%20Agentic%20Control%20of%20Microduck%20in%20Isaac%20Sim%20and%20Jetson%20Orin%20Nano.md)
 <!-- END:huggingface -->
 
 ### 🔹 vLLM Blog
