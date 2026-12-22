@@ -25,7 +25,7 @@
 
 ### 🔹 NVIDIA News
 <!-- START:nvidia -->
-- [Run Any Inference Engine in Its Own Container with a More Modular Dynamo](docs/nvidia/developer/2026-12-18/Run%20Any%20Inference%20Engine%20in%20Its%20Own%20Container%20with%20a%20More%20Modular%20Dynamo.md)
+- [Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents](docs/nvidia/blogs/2026-12-17/Into%20the%20Omniverse_%20How%20Developers%20Turn%20Ideas%20Into%20Simulations%20With%20Frontier%20AI%20Agents.md)
 <!-- END:nvidia -->
 
 ### 🔹 Hugging Face Blog
