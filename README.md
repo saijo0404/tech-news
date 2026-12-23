@@ -8,10 +8,11 @@
 
 ### 🔹 Google News
 <!-- START:google -->
-- [Spot market shifts faster with Google Trends in Ask Advisor.](docs/google/blog/2026-12-21/Spot%20market%20shifts%20faster%20with%20Google%20Trends%20in%20Ask%20Advisor.md)
-- [What’s new in AI infrastructure and orchestration in December](docs/google/cloud/2026-12-21/What_s%20new%20in%20AI%20infrastructure%20and%20orchestration%20in%20December.md)
-- [Cloud CISO Perspectives: 3 cloud security lessons from 2026](docs/google/cloud/2026-12-21/Cloud%20CISO%20Perspectives_%203%20cloud%20security%20lessons%20from%202026.md)
-- [70 of our most helpful tips and prompts of 2026](docs/google/blog/2026-12-21/70%20of%20our%20most%20helpful%20tips%20and%20prompts%20of%202026.md)
+- [How we got Gemini back to the frontier](docs/google/blog/2026-12-22/How%20we%20got%20Gemini%20back%20to%20the%20frontier.md)
+- [GM is building its new in-car OnStar assistant with Google Cloud and Gemini](docs/google/blog/2026-12-22/GM%20is%20building%20its%20new%20in-car%20OnStar%20assistant%20with%20Google%20Cloud%20and%20Gemini.md)
+- [Embedding-free topic discovery in Google Shopping](docs/google/research/2026-12-22/Embedding-free%20topic%20discovery%20in%20Google%20Shopping.md)
+- [Bringing real-time security oversight to AI agents](docs/google/blog/2026-12-22/Bringing%20real-time%20security%20oversight%20to%20AI%20agents.md)
+- [Bringing real-time security oversight to AI agents](docs/google/deepmind/2026-12-22/Bringing%20real-time%20security%20oversight%20to%20AI%20agents.md)
 <!-- END:google -->
 
 ### 🔹 NVIDIA News
