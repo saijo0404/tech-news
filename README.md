@@ -28,8 +28,9 @@
 
 ### 🔹 vLLM Blog
 <!-- START:vllm -->
-- [Don't Let One NPU Stall Your MoE Cluster: Inside vLLM Ascend's Async EPLB](docs/vllm/blog/2026-12-18/Don_t%20Let%20One%20NPU%20Stall%20Your%20MoE%20Cluster_%20Inside%20vLLM%20Ascend_s%20Async%20EPLB.md)
-- [Toward Zero-Mismatch RL on Any Mix of NVIDIA GPUs](docs/vllm/blog/2026-12-18/Toward%20Zero-Mismatch%20RL%20on%20Any%20Mix%20of%20NVIDIA%20GPUs.md)
+- [Exploiting Activation Sparsity in Amazon Ergo](docs/vllm/blog/2026-12-22/Exploiting%20Activation%20Sparsity%20in%20Amazon%20Ergo.md)
+- [Muse Glimmer 1.5 on vLLM: From DGX Spark to the Datacenter](docs/vllm/blog/2026-12-21/Muse%20Glimmer%201_5%20on%20vLLM_%20From%20DGX%20Spark%20to%20the%20Datacenter.md)
+- [Introducing recipes.vllm-sr.ai: Ready-to-Run Routing for Your Agents, on Any Model and Any Hardware](docs/vllm/blog/2026-12-21/Introducing%20recipes_vllm-sr_ai_%20Ready-to-Run%20Routing%20for%20Your%20Agents_%20on%20Any%20Model%20and%20Any%20Hardware.md)
 <!-- END:vllm -->
 
 ---
