@@ -27,9 +27,9 @@
 
 ### 🔹 vLLM Blog
 <!-- START:vllm -->
-- [Exploiting Activation Sparsity in Amazon Ergo](docs/vllm/blog/2026-12-22/Exploiting%20Activation%20Sparsity%20in%20Amazon%20Ergo.md)
-- [Muse Glimmer 1.5 on vLLM: From DGX Spark to the Datacenter](docs/vllm/blog/2026-12-21/Muse%20Glimmer%201_5%20on%20vLLM_%20From%20DGX%20Spark%20to%20the%20Datacenter.md)
-- [Introducing recipes.vllm-sr.ai: Ready-to-Run Routing for Your Agents, on Any Model and Any Hardware](docs/vllm/blog/2026-12-21/Introducing%20recipes_vllm-sr_ai_%20Ready-to-Run%20Routing%20for%20Your%20Agents_%20on%20Any%20Model%20and%20Any%20Hardware.md)
+- [MAGI-2 on vLLM-Omni: Day-0 Support for OpenSource Largest MoE Diffusion Model](docs/vllm/blog/2026-12-29/MAGI-2%20on%20vLLM-Omni_%20Day-0%20Support%20for%20OpenSource%20Largest%20MoE%20Diffusion%20Model.md)
+- [From Vendor Forks to Native Plugins: Inside vLLM Ascend's Plugin Architecture and Evolution](docs/vllm/blog/2026-12-28/From%20Vendor%20Forks%20to%20Native%20Plugins_%20Inside%20vLLM%20Ascend_s%20Plugin%20Architecture%20and%20Evolution.md)
+- [GLM-5.4 on vLLM: Day-0 Support for Large Looped Model](docs/vllm/blog/2026-12-23/GLM-5_4%20on%20vLLM_%20Day-0%20Support%20for%20Large%20Looped%20Model.md)
 <!-- END:vllm -->
 
 ---
