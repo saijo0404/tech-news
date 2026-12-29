@@ -8,11 +8,10 @@
 
 ### 🔹 Google News
 <!-- START:google -->
-- [How we got Gemini back to the frontier](docs/google/blog/2026-12-22/How%20we%20got%20Gemini%20back%20to%20the%20frontier.md)
-- [GM is building its new in-car OnStar assistant with Google Cloud and Gemini](docs/google/blog/2026-12-22/GM%20is%20building%20its%20new%20in-car%20OnStar%20assistant%20with%20Google%20Cloud%20and%20Gemini.md)
-- [Embedding-free topic discovery in Google Shopping](docs/google/research/2026-12-22/Embedding-free%20topic%20discovery%20in%20Google%20Shopping.md)
-- [Bringing real-time security oversight to AI agents](docs/google/blog/2026-12-22/Bringing%20real-time%20security%20oversight%20to%20AI%20agents.md)
-- [Bringing real-time security oversight to AI agents](docs/google/deepmind/2026-12-22/Bringing%20real-time%20security%20oversight%20to%20AI%20agents.md)
+- [6 ways to stick to your 2027 resolutions with Search](docs/google/blog/2026-12-28/6%20ways%20to%20stick%20to%20your%202027%20resolutions%20with%20Search.md)
+- [Celebrating our Google Intelligent Endpoints Champions and Partners](docs/google/cloud/2026-12-28/Celebrating%20our%20Google%20Intelligent%20Endpoints%20Champions%20and%20Partners.md)
+- [Transforming raw NMR spectra into precise molecular structures](docs/google/research/2026-12-23/Transforming%20raw%20NMR%20spectra%20into%20precise%20molecular%20structures.md)
+- [How we’re partnering with Japan’s creative community to build AI responsibly](docs/google/blog/2026-12-23/How%20we_re%20partnering%20with%20Japan_s%20creative%20community%20to%20build%20AI%20responsibly.md)
 <!-- END:google -->
 
 ### 🔹 NVIDIA News
