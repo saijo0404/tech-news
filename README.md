@@ -26,9 +26,10 @@
 
 ### 🔹 vLLM Blog
 <!-- START:vllm -->
-- [MAGI-2 on vLLM-Omni: Day-0 Support for OpenSource Largest MoE Diffusion Model](docs/vllm/blog/2026-12-29/MAGI-2%20on%20vLLM-Omni_%20Day-0%20Support%20for%20OpenSource%20Largest%20MoE%20Diffusion%20Model.md)
-- [From Vendor Forks to Native Plugins: Inside vLLM Ascend's Plugin Architecture and Evolution](docs/vllm/blog/2026-12-28/From%20Vendor%20Forks%20to%20Native%20Plugins_%20Inside%20vLLM%20Ascend_s%20Plugin%20Architecture%20and%20Evolution.md)
-- [GLM-5.4 on vLLM: Day-0 Support for Large Looped Model](docs/vllm/blog/2026-12-23/GLM-5_4%20on%20vLLM_%20Day-0%20Support%20for%20Large%20Looped%20Model.md)
+- [Introducing the Cloud TPU Backend for vLLM-Omni: Image and Video Generation](docs/vllm/blog/2026-12-30/Introducing%20the%20Cloud%20TPU%20Backend%20for%20vLLM-Omni_%20Image%20and%20Video%20Generation.md)
+- [Full-Duplex Tool Calling with MiniCPM-o 5.5 on vLLM-Omni](docs/vllm/blog/2026-12-29/Full-Duplex%20Tool%20Calling%20with%20MiniCPM-o%205_5%20on%20vLLM-Omni.md)
+- [vime v0.4.0 — High-Performance, Reliable RL Training Across Hardware Platforms](docs/vllm/blog/2026-12-29/vime%20v0_4_0%20_%20High-Performance_%20Reliable%20RL%20Training%20Across%20Hardware%20Platforms.md)
+- [From Requests to Programs: Agent-Aware Scheduling in vLLM-Router](docs/vllm/blog/2026-12-28/From%20Requests%20to%20Programs_%20Agent-Aware%20Scheduling%20in%20vLLM-Router.md)
 <!-- END:vllm -->
 
 ---
