@@ -8,10 +8,9 @@
 
 ### 🔹 Google News
 <!-- START:google -->
-- [6 ways to stick to your 2027 resolutions with Search](docs/google/blog/2026-12-28/6%20ways%20to%20stick%20to%20your%202027%20resolutions%20with%20Search.md)
-- [Celebrating our Google Intelligent Endpoints Champions and Partners](docs/google/cloud/2026-12-28/Celebrating%20our%20Google%20Intelligent%20Endpoints%20Champions%20and%20Partners.md)
-- [Transforming raw NMR spectra into precise molecular structures](docs/google/research/2026-12-23/Transforming%20raw%20NMR%20spectra%20into%20precise%20molecular%20structures.md)
-- [How we’re partnering with Japan’s creative community to build AI responsibly](docs/google/blog/2026-12-23/How%20we_re%20partnering%20with%20Japan_s%20creative%20community%20to%20build%20AI%20responsibly.md)
+- [60 of our biggest announcements in 2026](docs/google/blog/2026-12-29/60%20of%20our%20biggest%20announcements%20in%202026.md)
+- [The latest AI news we announced in December 2026](docs/google/blog/2026-12-29/The%20latest%20AI%20news%20we%20announced%20in%20December%202026.md)
+- [Unauthorized exfiltration from a testing environment](docs/google/blog/2026-12-29/Unauthorized%20exfiltration%20from%20a%20testing%20environment.md)
 <!-- END:google -->
 
 ### 🔹 NVIDIA News
